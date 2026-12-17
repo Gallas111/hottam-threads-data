@@ -7,130 +7,148 @@
     "리뷰",
     "스팀"
   ],
-  "fetchedAt": "2026-12-17T02:21:38.850Z",
+  "fetchedAt": "2026-12-17T09:43:44.243Z",
   "items": [
-    {
-      "id": "DVtaxDykrjF",
-      "username": "@optimaarchgames",
-      "permalink": "https://www.threads.com/@optimaarchgames/post/DVtaxDykrjF",
-      "text": "optimaarchgames 게임 03/10/26 개발 경험이 전혀 없는데 생전 처음으로 게임을 만들어봤습니다 의견 부탁드려요 혼자서 묵묵히 그냥 게임을 만들어보고 있는 사람입니다 원래는 개발자도 아니고 그냥 여러 게임을 하면서 게임을 좋아만 했었습니다 “나도 언젠가는 꼭 게임 만들어보고 싶다”는 생각이 들었었는데 ai가 좋아진 이제는 기회다 라고 생각해서 뛰어들게 되었습니다 대충 만든지 4개월 정도 됐습니다 지금 만들고 있는 게임은 슬롯머신 오토배틀러 로그라이크 디펜스 게임 입니다 슬롯머신을 돌려서 당첨되면 유닛이 전장에 뽑히게 되고 웨이브를 막는 방식 입니다 유닛은 흡수해서 성장시키고 승급을 시킬수있습니다 아이템과 유물로 빌드를 만들고 슬롯머신의 확률을 조작할수있습니다 아직 완성도는 많이 부족한데 그래도 어느 정도 게임 형태는 나온 것 같아서 한번 올려봅니다 아래는 현재 게임 스샷들 입니다 게임 이름: Slotbound 플랫폼은 스팀 입니다 Translate 757 157 73 125",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwFV_VyE&_nc_oc=AdqdHhTWEvZSuoAfKy4yWYW2J9Bsh335gf3Zkm11T4ukHY2bt1tCZzKgBRGqrkgyxe0&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXIGvuVzQoaX7mJiPdW0yhsNTIxv6I_T45NnroJJqe5AA&oe=6B2903D3",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/650204066_18047948882513084_8002824603625547602_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0OTg0OTM5MjUzOTUwNjI5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkyMC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=lsg1snOMidAQ7kNvwHI4osA&_nc_oc=Adq9qzO0i95iwxfGBoGOqY5l_-F2iODhxLmDdUW2SeKpBTBMRhpW12N2GGM-2j-5Cww&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW0AOMkvsHnCWon5dGxNY2nvlPiyzasMhMDzFNZDK88-A&oe=6B29062D",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/649179887_18047948897513084_4603145387033212707_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0OTg0OTM5NTM0OTcwNDM4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkyMC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=k9X39VwlE7cQ7kNvwEZvZHo&_nc_oc=AdrsAlXC4f_rqbt9ZFV25u8mAUVX_8-LI_aUMBpqltEA2MSsd6iA8hpd8bVIP-wpyu4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXwJ799WLSdXYX4TBBlm_EwwtrjJWFwVbDA3061X1Rkuw&oe=6B2912E7",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/649845364_18047948900513084_3941557261936283474_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0OTg0OTM5NTUwMDcyMzA4NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkyMC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=3hYe7-D_3J0Q7kNvwFYnXfK&_nc_oc=AdrmTmr6WaOqSwkpGxELbqVLJeOGiq-Uh-hFF1VWjazoYS1YTeTW5oU2ZLU-19YDXgc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWrbM9abB7YegVrs0JaQk1SCOANsE7YEcqbMnFINd3yDw&oe=6B2926E1",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/649253755_18047948909513084_7683493534574707921_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0OTg0OTM5NTc2MDc1MDA4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkyMC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=S3yY9Q9eZCUQ7kNvwFIdgj3&_nc_oc=AdrFddToGvnTvv_NvP58AaJ0mN9ctCDuD_QaClYe-MHlCOigsaeAJsP4ywvSpKQhXfI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXBOrPq0NFYT-JytYgrEVB7RFC2fXaxyzx8pPc4fD3WnQ&oe=6B291932"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "게임"
-    },
-    {
-      "id": "Dg_s1tLoMTE",
-      "username": "@aztechnology_youtube",
-      "permalink": "https://www.threads.com/@aztechnology_youtube/post/Dg_s1tLoMTE",
-      "text": "aztechnology_youtube AI Threads 22h 딸깍으로 27시간째(아직 돌아가는중) 스스로 개발중인 게임 화면 그래픽이나 코딩 능력은 이제 필요 없다. Translate 3 4 1 2",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/470918209_1332883914741272_1062482982071450942_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GEGkERwY1kM4QLwEAD49RJaksr4ObkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=kb2RMNYfaA4Q7kNvwFt0C-n&_nc_oc=AdoF-hzdavFlzxh2ohCVz2geYAWU_zUh9y2duPJWzPBLTpYtGUmPDHZXe6fXuvNZH9M&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXlaoCFYc9ZClLv3qoma6NM1hoLCLMETSIP5fR_4Osv2g&oe=6B292AEE",
-      "media_images": [
-        "https://scontent.xx.fbcdn.net/v/t1.6435-9/722635384_18590137618044171_7444848202374067606_n.png?_nc_cat=1&ccb=1-7&_nc_sid=b55947&_nc_ohc=GwgSsESqeScQ7kNvwEeNlCO&_nc_oc=AdrzBNInNziwRibFJgh8TMrYRQu9lgn-rlfg02DCPPvgSWGf00su-l-18qgw9q1U8Og&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&oh=00_AQUbuGFiD3QWVRQX8WgTv_Spz0oXcXgAVmhP-M19b4VgAQ&oe=6B4ACF5D",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958217088_17963639943278133_7821029165970580607_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzE1NDk3OTgwNzQ3OTM5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=QJ3L1_uFo7IQ7kNvwFTcH1u&_nc_oc=AdqRjmPqFUGcJXJky1NepOLAZY-NOCjCFfoUFxBZAwnyzDS7TsZKrFflA8GlXfcstAc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQU_rNuys0Zq9-RsrGaruM5ZStqOTCzOcRHZ5CdjaLUG1Q&oe=6B28FDD9",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958334693_17963639973278133_3239495796459130242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzE1NTAwMTAwMTMzODM3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=F6Q3rjTN_BQQ7kNvwGsIcs3&_nc_oc=AdpeRIMmJr4trvCmMV-mkLxa9fXsY-KYehu8BbI1DyP2LRdUouh1yPMCX_hhHiXYEB8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW190WtdWOwcOnoy292AjvaBDcHIN2PuHhSnlMzdywmtw&oe=6B290A76"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "게임"
-    },
     {
       "id": "Df83vAvGQ8p",
       "username": "@optimaarchgames",
       "permalink": "https://www.threads.com/@optimaarchgames/post/Df83vAvGQ8p",
-      "text": "optimaarchgames 게임 11/19/26 혼자 개발한 첫 게임이 출시 일주일 만에 총매출 18억 가까이 나왔습니다. 출시하고 나서는 매일 버그 잡고 업데이트하느라 정신없이 지냈는데 벌써 일주일이 지났네요 ㅎㅎ 아직 부족한 점도 많지만 앞으로도 꾸준히 업데이트하면서 더 좋은 게임으로 만들어 나가겠습니다. 정말 감사합니다!! Translate 1.4K 188 64 300",
+      "text": "optimaarchgames 게임 11/19/26 혼자 개발한 첫 게임이 출시 일주일 만에 총매출 18억 가까이 나왔습니다. 출시하고 나서는 매일 버그 잡고 업데이트하느라 정신없이 지냈는데 벌써 일주일이 지났네요 ㅎㅎ 아직 부족한 점도 많지만 앞으로도 꾸준히 업데이트하면서 더 좋은 게임으로 만들어 나가겠습니다. 정말 감사합니다!! Translate 1.4K 189 65 300",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwFV_VyE&_nc_oc=AdqdHhTWEvZSuoAfKy4yWYW2J9Bsh335gf3Zkm11T4ukHY2bt1tCZzKgBRGqrkgyxe0&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXIGvuVzQoaX7mJiPdW0yhsNTIxv6I_T45NnroJJqe5AA&oe=6B2903D3",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwHi90dq&_nc_oc=Ado_2MRwEWRYWt46xsgcRZSJrwK7uAVagTUVxYHiEmGH9QKoHZISvTOQqgFrqY0UpB8&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUe0B8sMyxWCRcd1lax0R_ehCC0Qs5IOXnh1mJDV6fvEA&oe=6B297453",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/902825651_18088261247513084_5251695752116161515_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDM0NDQ4OTM4MDgxMDUzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI5OS5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=z2brxwivOcYQ7kNvwGGZdyq&_nc_oc=AdrRmmy8rOmYj3RUYBX8OeeNOLZJ28mYO1pQHRMUsOpNbnn-FlsTH6CbNIU-kySd7hk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWeQMAKJ7Wng5Lrj2o9HGVv0Xm2zSX--riXsaI7whQdPA&oe=6B290223"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/902825651_18088261247513084_5251695752116161515_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDM0NDQ4OTM4MDgxMDUzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI5OS5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=z2brxwivOcYQ7kNvwEUeODX&_nc_oc=AdqDxV5vM8I1kxomgy8G3v1Lq92XeFHSGOQvvGJWUs1UyR-azalsqQw6ITVgT-COLh0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWFtQPKZ33GwBQiGN3WFtNIINxW9ZEVZvxt3TURog-5dA&oe=6B2972A3"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "게임"
     },
     {
-      "id": "Db8u8rQkgHZ",
-      "username": "@geonzzaang",
-      "permalink": "https://www.threads.com/@geonzzaang/post/Db8u8rQkgHZ",
-      "text": "geonzzaang 게임 08/12/26 나랑 짱구게임 친구하자!!!! 짱구주사위대작전 UJ4FJED 친구 추가해죠오 😢 같이하쟝😚 Translate 2 1",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/739836419_17970031743113827_8634128452870281533_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GAMCGSxjmqYOptc-AD0ZbRIVltJ3bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=tqEzjlY4mXYQ7kNvwGWBl4Y&_nc_oc=Adr0uKkqRjpzvGFT9l9JpOvH13f66ywuuKf0VFNb0vj5pOR_J2SIe2Lm5B6ee1S60gY&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWcS25MB5-L4Yq9gIqTsDPYzh5yjygzl-AZ5WAH0jNBog&oe=6B292644",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/772154540_17975840838113827_3904635504961038651_n.webp?_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk2MjI0ODI1MTkzNjIxMTQxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjIwOC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=2kp42REkG10Q7kNvwERdrnR&_nc_oc=AdrxW2-W6-pocxffT-QkmRlmB07d1dGhz0AhWePNFk_JvlycOHqYUf9ruMB6kp6saiA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQU8VkmV8ugx3g-aL70btFfZnwIwGdrzn70y5YR8c3uKug&oe=6B292EA0"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "게임"
-    },
-    {
-      "id": "Db9-3mxmAT9",
-      "username": "@dr.vivian_solv",
-      "permalink": "https://www.threads.com/@dr.vivian_solv/post/Db9-3mxmAT9",
-      "text": "dr.vivian_solv 08/12/26 우리 돈자랑빼고 제일 잘하는거 자랑해볼까요? Translate 1.3K 1.5K 52 6",
+      "id": "DhC3IHWD44s",
+      "username": "@wildrift_kr",
+      "permalink": "https://www.threads.com/@wildrift_kr/post/DhC3IHWD44s",
+      "text": "wildrift_kr 12m 저녁 게임 한 판 전에 스하리 🎮 와일드리프트·모바일게임 좋아하는 분들 소통해요. 스하리=반하리, 댓글 남겨주시면 찾아가요! Translate 2 1 2",
       "has_image": false,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/774597573_18145062319492344_7325204524867901867_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GMVrKy74DPuJ1nZAAKvZ1Wu0WqhlbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=l94_vtIVzF0Q7kNvwHR0K8h&_nc_oc=AdrW3flXdf0JsuheDa-B__DBTeojrSUxb9Bidsz_18fAkcLXo1PwKXd_R9RD_wjwHR0&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUkeBc1gnTCVZ-zGdzxIJ-XmoqeA-YhPAIDrSmzfTb_5w&oe=6B2909F3",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/573547802_17875545642433127_1952331855372225563_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GBqlLyJn_i7MtoE-ABsMJIN6ExgbbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zMjAuQzMifQ%3D%3D&_nc_ohc=1ozW_b6qlz4Q7kNvwHWyU11&_nc_oc=Adrh_wI-yCTDl9brFKRuIiZcBs1P-kYu0YdEos1VOQj2Wj0UjCPzpIMLOEYdH8dQA38&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV1phdnd7C1Z58YWwkARx3BVomjtnyGXWDsN4TH2Qo0NA&oe=6B297B21",
       "media_images": [],
       "video_url": null,
       "video_poster": null,
       "_keyword": "게임"
     },
     {
-      "id": "DcAaMLemhDQ",
-      "username": "@yoonlee_k",
-      "permalink": "https://www.threads.com/@yoonlee_k/post/DcAaMLemhDQ",
-      "text": "yoonlee_k 08/13/26 전 게임을 만듭니다~^.^ Translate 70 8 1",
+      "id": "DfZHqvICR79",
+      "username": "@aiart79_ai",
+      "permalink": "https://www.threads.com/@aiart79_ai/post/DfZHqvICR79",
+      "text": "aiart79_ai 11/05/26 🚀 게임 만드는 사람들 여기 모여봐! 요즘 혼자서 게임 만드는 사람 정말 많아졌지? AI로 코딩하고, 그림도 만들고, 밤새 게임 만들고 있는 사람들! 🙌 그런데 막상 서로 소통할 곳은 생각보다 많지 않더라. 그래서 시작해 보려고! 🎯 우리의 첫 번째 목표는 300명! 거창한 모임 아니야. 잘하는 사람도, 이제 막 시작한 사람도 환영이야. 내가 만든 게임 자랑해도 좋고, 개발하다 막힌 부분 물어봐도 좋고, 그냥 다른 사람 게임 구경만 해도 좋아! 서로 응원하면서 같이 커가는 친구들 만들자! 🔥 게임 만드는 사람이라면 우리 같이 놀자! ❤️ #게임개발 #인디게임개발 #바이브코딩 #1인게임개발 #스친환영 Translate AI content 130 114 38 2",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/448166674_801319418769524_6169307922756062339_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GBJ7thp0sE63y9gCAIPM4I3eyJ1VbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zOTIuQzMifQ%3D%3D&_nc_ohc=LwX6TJoMntsQ7kNvwHWfsqR&_nc_oc=AdoP2pUVDtyMMNAb5bEo7YbrOb8lPWu9vMOWsHDlxZI8Wn-9whxx3gcv_YOsVtYt6TI&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUWe6Qcy7az47Bt2d08Pnon-KTicmc0PY9M8z7Y6Heiew&oe=6B291751",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/934866457_17929557711440589_2056213863159935704_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GBnuuDfNyl521rI-ANiy4T_dI4kcbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDEuQzMifQ%3D%3D&_nc_ohc=c4mw8HTr3-oQ7kNvwHV_QkC&_nc_oc=AdoywpZ-M6FVh2OPApKFCkK69-XiCwLIqdlGyOBBfCGuIeeA5xIftnYt24jhKb8NFZY&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUv3_6Drzyn1I-Ma_4lcsg8eISrr1ksyWN4mAzOR8Glqw&oe=6B2993DC",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/773967603_17953469187234045_1238061872699442641_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk2MzI4Mjg1ODI1MzYxOTQwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjE1MC5zZHIucmVndWxhcl9waG90by5DMy5fZiJ9&_nc_ohc=J8tPRr3BnocQ7kNvwFYzU21&_nc_oc=AdonaoayoLrexKZEp5NNxIlf1XNBhzDsXijVL5e1VfkMNKFJlJrd5lN61eZ4J9kwWiI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW5U5ftYnKfCtFGesHwsLxGLZJrthGeq8Du91X950zP4w&oe=6B291F8B"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/889940577_17926218183440589_6853274963874407934_n.webp?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDI4MTQ2NTE3NjUzMDY4NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI1NC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=NYIyDboDsBcQ7kNvwFBjQey&_nc_oc=AdrsG4x75qLnypf10Upn6pIEEWVXi3yXUYdXpV5F87S4MiPSpMJeY23jPTrKOUSssLE&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVENtPmROK12n4Pj0grkgFwcS_QE9ShsANEQAeaOioRlg&oe=6B29857F"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "게임"
     },
     {
-      "id": "DdbqCvFCduI",
-      "username": "@optimaarchgames",
-      "permalink": "https://www.threads.com/@optimaarchgames/post/DdbqCvFCduI",
-      "text": "optimaarchgames 게임 09/18/26 슬롯바운드 개발일지 오랜만에 올립니다! 현재 아이템 추가하고 있는데 그중 하나인 목제 사격탑 입니다 플레이어들에게 직관적으로 재밌는 경험을 주기 위해 노력하고 있습니다 ㅎㅎ 출시일까지 이제 2개월도 안남아서 더 불태우고 있네요~ Translate 92 19 2 10",
+      "id": "Dg1MztzEo2K",
+      "username": "@cffracer",
+      "permalink": "https://www.threads.com/@cffracer/post/Dg1MztzEo2K",
+      "text": "cffracer 게임개발 5d 실 개발 기간으로 보니까 8개월 가량이고 일년이 되가네. 너무 오래 걸리고 절대영도 게임도 여행 게임도 만들고 싶어서 출시 스팩 조정 중. 혼자 하니까 하고팠던 걸 다 때려넣는 나를 말려줄 사람이 없어. 죽을 때까지 오도방타고 게임 만들고 싶지만 영원히 방구석에서 혼자 제작만하는 건 아니지! 특기를 살릴 때가 되었어. 내 특기는 출시. 출시 때까지 만들 것과 업데이트 할 것을 구분하기로 드디어 나님과 합의를 봤다. 뭘 뺄지 2차전 돌입. 나님 일로와서 앉아보세요. Translate 38 56 2",
+      "has_image": false,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/657343807_18070116260296135_7525853105944144321_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GD9FLifHtb7MrDJAAMEpkrOGM3FobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ymLMxE3XfcAQ7kNvwGrmAxl&_nc_oc=AdrH6AaLkwI6RdaYwrwybrbvYuiOpjkPP6Eo6QjHWUgQi_j4g_trO5p2GGt_wUxd72Q&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXCzAm1Z4J3Y0GDw8t5iJLPi5fN46g5zMwfhLRZtVd4kQ&oe=6B296A02",
+      "media_images": [],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "게임"
+    },
+    {
+      "id": "DhCos8_Dz_g",
+      "username": "@juyeong6605",
+      "permalink": "https://www.threads.com/@juyeong6605/post/DhCos8_Dz_g",
+      "text": "juyeong6605 인디게임 2h 한글 단어 게임 〈낱말의 숲〉에서는 수박을 뒤집으면 박수가 됩니다. 같은 두 글자인데 싸우는 방식은 달라요. 수박은 터지고, 박수는 쫙 퍼져요. 누르는 순서만 바꿔도 다른 정령이 나오니까, 손에 든 글자를 한 번 더 뒤집어 읽어 보게 되는 게임이에요. 짐스스토어에서 직접 만들었고 이번에 한국 App Store에 출시됐습니다. 첫 세 마당 무료, 전체판은 3,300원 한 번 구매예요. apps.apple.com/kr/ap… 영상은 PC 촬영판에서 손패를 미리 맞추고 속도를 조절해 찍었어요. 목소리는 AI로 만들었습니다. Translate AI content 1 2",
       "has_image": true,
       "has_video": true,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwFV_VyE&_nc_oc=AdqdHhTWEvZSuoAfKy4yWYW2J9Bsh335gf3Zkm11T4ukHY2bt1tCZzKgBRGqrkgyxe0&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXIGvuVzQoaX7mJiPdW0yhsNTIxv6I_T45NnroJJqe5AA&oe=6B2903D3",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/937443619_18134683271511103_1845526868996564561_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GCNB4Dc-PIP6ZW1AAFGm_snooJwZbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=4NrRR9HtoUQQ7kNvwHjfkj7&_nc_oc=AdqEDFPip8Yp-vr7aEyeaVY2KLo66ne3sLtWjDCw3xU_gWA6PH0rzYkabcYLMjwOUbU&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXFhfWu3Bnq2XoobJl_YdSe1MGz2Xm3PUiHz3aZPA_giQ&oe=6B29698B",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/814875024_3632437330268161_2820906781481182013_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4ODk2NjgwMDkwOTUyMzg0OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&_nc_ohc=U5grOJulNHgQ7kNvwGJsSHZ&_nc_oc=Ado8cJ9j6vrzEeKNbQ0-anqhl_hsE0lxShOMZdfAMcPMTPf_AQaCbW3kaSjuVLxEzb8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXgTeZY_oLW-qHVzbnUmS-0jrbN6Muh4MMioH9_L0dKPA&oe=6B293204"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958182306_1940540150652502_1271150383015874309_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mzk4MTYyNTU4Njc2MTY5Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=LhxF_uEERVwQ7kNvwGy_O0x&_nc_oc=Adr18HMkbz6FOVfkhFqSl8n-2OYoNOpl5xGUQJh0N0gaSkKWcSWCuY9ijWSRtgFyz4U&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXUR_nirpKvZgYMMXdnAQ8CGlE3zwQPxDZUu9TGYqZPpw&oe=6B2981FD"
       ],
-      "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQP0F8FXyFSoazZr8Ju6pFDjMHO1M_IGL6kno43A1Eik-ZUoAJB61-Lu4K4b66uFhJulwst5_ltgeubc2tasyG3QfAhmDm5bSrNy7jE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=1y2S1csWa_YQ7kNvwFCzrOP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNzkxMTQwMTk1MTMwODQsImFzc2V0X2FnZV9kYXlzIjo4OSwidmlfdXNlY2FzZV9pZCI6MTAxNjQsImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9e15ea98228d74b&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9DNjQ3NzczNkE0RTU5QzI0QUQwRkZBREQzN0Y1N0M5N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q3NEMxNjYwQ0MxRDVERTcxQTE2M0ZDOTlFNjAyQzk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4i-WP-LadQBUCKAJDMywXQC5U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Ccg23me2RSuYYwKNANS-90eE4qbKukIPFYdDTQFGgZb0jiJSyw6mC8V1fnbmyA1B7qp2NKJkTrT5wTyOHWXvmv2iHBhix3DSiKle6MsNj1LWIroeo5rqL6P54&oh=00_AQX_UEzRzTUs8FI_gRYxyBFZ-CVPp-oWXHMv2iROkYpSSQ&oe=6B2530CD",
+      "video_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQNeS7MXHFsM9RKvQkBcx6T-5acjpcfsP9sa6k0qiaL54bwar6NPjH61GVIYzBXToSeYMAEZtYRoOyR-KNxcDB_uqKSZkZlO04l0D2Y.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=6kC5qfWjLosQ7kNvwH3Nii7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk0NjEyMDM3NTE2MjQ5MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cf9bfdb9fe7cedd6&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85NDU5M0MzNjc1MUQ0MzZDODdBMjcwNkM3NEUxRjNFMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RDQzBGNTg5RUIzMDRDNkM5RDIxNDk5Q0ZCMjBEOEVFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb62fag2PngPxUCKAJDMywXQDCZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U120I2mR6flU487cxn2YF_QPHd1CGqHxqaTslYK5nOLw5-r_x6oVhJWK3y6ntAC5DtQvJu8LxTfaQKyidQNSAKbgCfEnbYeHqH9JUqY-IpxM-_AATjeQqrliqvE&oh=00_AQXL1WqXgCG77hXll0HvXJIJpV0IbowaSEqn6khLs8IJUA&oe=6B259FF2",
       "video_poster": null,
       "_keyword": "게임"
     },
     {
-      "id": "DeL25oMlE32",
-      "username": "@min_g1214",
-      "permalink": "https://www.threads.com/@min_g1214/post/DeL25oMlE32",
-      "text": "min_g1214 스하리 1000명 프로젝트 10/07/26 게임 같이하고싶다 메이플 말고도 롤도하고 다른게임도 하는데 초보야 알려주면 다 열심히할자신있어 스하리=반하리 인팔도 하면 좋아~ Translate AI content 23 12 14",
+      "id": "Dg9zpjco0xi",
+      "username": "@run.your.nation",
+      "permalink": "https://www.threads.com/@run.your.nation/post/Dg9zpjco0xi",
+      "text": "run.your.nation 게임 1d 헌법재판소가 안 된다고 했는데 여기서 난 이런 선택을 해버려. \"그냥 밀어붙여.\" 그날 이후 청년들이 등을 돌렸어. 너라면 어떡할래? Translate 1",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/814998888_17957173923228190_3925609571166049882_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GGjlkzAeKt1c9Ms-AFrWOTAbkXo2bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NDkuQzMifQ%3D%3D&_nc_ohc=F9Qn1V4bnZoQ7kNvwHIDbyY&_nc_oc=AdpyvZwzkA4yDDOYErmglHIkH9W-_UHUPLIqBco6KbCQ0iTbkICavOo4a40zor-d5_I&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVSY-uJu1ax1ILemeHaYY_nYQl8bIbT600FlLeIhnLPRg&oe=6B29070E",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/941979733_18020734964763186_1642968483670291067_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GFV4JTgyiipSwwVAAHtyVI4h-8wWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=XVF1_pV_L6oQ7kNvwEU-6xp&_nc_oc=AdpVYnz08usBEdcTaFCenfP3vBIeciE_7RKbgiGVZCtSSRNWNcZjrhR1m3UW4zgfAIk&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQViKDaSfcArM8NThw80K61vr4AEbRWhgQ3MTqsxhcK1-Q&oe=6B296C42",
       "media_images": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/832777939_17960011047228190_1727623521307920755_n.webp?_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMjUzNDE0ODUzMTMxMDA3MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0OC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=MA-cXQYhb0EQ7kNvwGRYgrR&_nc_oc=AdoYT1RCVtqEyaRU7L6snAkITilqqH-D27zPm0lJges72lCJIYYnterUOKIxWQcnP9g&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=nAW-VUctmUMiiG-8U-L9qA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUJRMHt0Fnn0o-rpyX9bSb4_tg5L017izrs8qnWjc8SYQ&oe=6B2934B6"
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958141381_18026981840759112_1036917472745057642_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjYyMDIyMTk1NDk4MTc5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=kdEQOkIJIo4Q7kNvwHAADwY&_nc_oc=Adqwj9SEGyiyFe9TC-oiIW_QCb6Aa4SsagZjrekYIUQ4wmhOUO9QcU8WMbC5q56gRPs&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUAvK0iSsMzoPvvbVZWokfK7ZdnB4Gmq1PNXeJjenfAJg&oe=6B297C3B",
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958607836_18026981870759112_5271387807821069039_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjYyMDI0NDIxMDA4MTMwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=PcrhjIETteIQ7kNvwGsmA-9&_nc_oc=AdqJ3nFERO0Qt_BEzEywXE4mKQ5RX2qxOLNNoEhotdpL6jWp1kJXiWV2jh1GhtT7Mr4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUIGYWoMRX4KSu1LW94KObSfAYlT1IY4Sgn-bWriJ-maA&oe=6B299398",
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958141175_18026981894759112_3493204101531323284_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjYyMDI2NDk3MTgzNjM3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=wUNNZSj6nSUQ7kNvwGdGglO&_nc_oc=AdrJrdXqi47sJagEvWWgjotIIy7-8t3dKsNVo85pzWxlCo8-0sBWwdacZ06ZNtGq2hQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXNyo2T0bg01dKoO9nmHDsrH25zCMeq0weTbaoUurVrDw&oe=6B297AED",
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958141142_18026981930759112_861572575673022562_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjYyMDI4OTQ2NjUxOTQwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=bR2mB88tFYQQ7kNvwHdz2Sd&_nc_oc=AdpmC2oISxHMzm2AdcCGM65cZUZSFgNYUsvalJ_Sq7IKE20PtbFMPSQ3MVEvbXZ-MEg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVdkie-R_vKaUiC-lL_Zhy7_oX1Yt4lUKtgFaWD7USi5Q&oe=6B299675"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "게임"
+    },
+    {
+      "id": "DgwrYsZH26x",
+      "username": "@money.realist.kr",
+      "permalink": "https://www.threads.com/@money.realist.kr/post/DgwrYsZH26x",
+      "text": "money.realist.kr 12/10/26 [중3 아들의 첫 연애 2편] 첫 데이트 3주 뒤, 아들이 또 밤에 내 방에 들어왔다. 문을 닫았다. 이번엔 노트를 들고 왔다. \"아빠, 다음 주가 걔 생일이야.\" 웃음을 참았다. \"그래서?\" \"선물 사야 되는데 나 지금 빚이 있잖아.\" 맞다. 아직 2만 5천원 남아 있었다. 아들이 노트를 펼쳤다. 이번엔 손으로 썼다. [수입] 용돈 - 50,000원 빚 갚기 - (-20,000원) 남는 돈 - 30,000원 [지출 예정] 선물 - ??? 케이크 - 15,000원 편지지 - 2,000원 \"아빠, 3만원으로 뭐 살 수 있어?\" \"…또 빌려줄까?\" 아들이 고개를 저었다. \"아니. 이번엔 내가 할 거야. 빚 있는데 또 빌리면 아빠처럼 점심 굶어야 되잖아.\" 1편 얘기를 기억하고 있었다. 다음 날, 아들이 자기 방 정리를 시작했다. 안 하는 게임 CD, 작아진 패딩, 초등학교 때 모은 카드. \"이거 당근에 팔 거야.\" 사진은 내가 찍어줬다. Translate 4.5K 420 50 335",
+      "has_image": false,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/928361232_17891980611620874_1396429516893241682_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GBCrVTcKEK9cqZA-AFLBSjw-HWETbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=D0aBmsy0HQwQ7kNvwF5GsOY&_nc_oc=AdpIVaoyPTc9QUsEnfLT8R2bXwMoKEoZUGSxZPmJPqiga5kNBAH9i2mJlz3VUr1rtAk&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXGFYmvmobgUKSRneVuKnrhl4ZPds08-G25mBNjpwukow&oe=6B2991F8",
+      "media_images": [],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "게임"
+    },
+    {
+      "id": "DhCvGUgGYji",
+      "username": "@cho_jip",
+      "permalink": "https://www.threads.com/@cho_jip/post/DhCvGUgGYji",
+      "text": "cho_jip 1인개발 1h 방치형 게임 만들고있는데 밸런스 잡기 너무 힘드네요... 어떤 ai가 가장 밸런스 맞출때 좋을까요? Translate 6 5",
+      "has_image": false,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/753006871_18057827123535897_2491363769965491514_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GBf54SwZIB2DfydAADo1EiMmGpMibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=aZ0G7yMHDukQ7kNvwFzX9v5&_nc_oc=AdojEJukBcx9oWyezF-g_QhO_0f0EAVSJMuDg3-e1drNI7RzvgHBUeKUnymOFUGxiWE&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=81dVJa1lP7XXQB6_9jbVvw&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX-3ndE2m754CnnpgHpiHG6w9LL_uPjCMHuA_7TvOQOPA&oe=6B2993BF",
+      "media_images": [],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "게임"
+    },
+    {
+      "id": "Dg2O6QcEiEK",
+      "username": "@sh_diana_1",
+      "permalink": "https://www.threads.com/@sh_diana_1/post/Dg2O6QcEiEK",
+      "text": "sh_diana_1 4d 스친들~~!☺️ 나 신작 대본 오늘 끝냈어! 메타극과 극중극 거기에 미스테리 판타지요소까지 더해진 극인데 체홉의 갈매기를오마주+재창작 해. 전하고자 하는 주제는 체홉 갈매기와 완전 달라. 그냥 독자적인 창작극이야. 3월에 고양에서 공연해~~🌸 이렇게 그 글을 보게된것도 인연인데 인스타에서 eungyeol_25을 팔로우 해주면 어떨까?💕 Translate 16 3 2",
+      "has_image": false,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/707378201_17949872034185360_4058502384964544684_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GBm8KSqQgFxCUMU-AKwo449qslI4bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=bG7ZrCW_lv4Q7kNvwHdwLLx&_nc_oc=AdrA6XEGF9oZgV4NHppbYZ4rhc8aUm_G3v116MeVTmyM_5ciJQL2jKHCfguJg_EZfr0&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVNUg3Iv4ZvndClP0sAmj3Ee3LKWVbB6fbuJi8vzQiaSA&oe=6B296958",
+      "media_images": [],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "신작"
+    },
+    {
+      "id": "Dg9FWUWE_oT",
+      "username": "@3letters_in",
+      "permalink": "https://www.threads.com/@3letters_in/post/Dg9FWUWE_oT",
+      "text": "3letters_in 웹소설 작가 일상 2d 신작 1회만 20번 고치고 있다 출간 후 불호 리뷰 피드백을 반영햐서 쓰는 중인데 그래서인지 진도가 예전처럼 쭉쭉 안 나간다 전작은 하루에 많게는 만 자를 썼는데 초고라 힘 빼도 되는 걸 알면서도 잘 안 된다🫠 Translate 8 3",
+      "has_image": false,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/848631700_18137295025610331_7458231844698582061_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GJQXlTJbHjATxm9AAC3sw_tY9oBnbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=2ricWwWDnXsQ7kNvwFL6cR5&_nc_oc=Adrp8BFg8TcDmo0ltNmVYKuJOqOrLCvCUq09k0BBwYH3HlS0yEd1e0YczvLlYebPJRw&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWvm7cbKsU_s7rKPCAfmVOQ827TD5eTw1EgfcClI4R7Xg&oe=6B298124",
+      "media_images": [],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "신작"
     },
     {
       "id": "DTJgCBTE5td",
@@ -139,9 +157,25 @@
       "text": "nak0602 웹소설 01/05/26 신작 런칭! 나름 재밌는 소재와 캐릭터를 결합해서 쓰고 있다고 생각은 하고 있는데.... 항상 그렇듯 어찌 될런지는 알 수가 없으니 긴장만 된다. 나름 햇수로 10년차 작가이니만큼 작법 기술은 늘었지만 그걸 내 글에 제대로 적용하는건 또 별개다. 뭐가 됐건, 올라갔으니 쭉 써내려 가야한다. 모쪼록 독자님들이 재밌게 봐주시길 바라면서! Translate 179 15 1",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/412619384_382236350849586_7345533713034184698_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GHgSmBgyoulVpFsBAPoHD2P_k-BlbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WIJbjDhUxegQ7kNvwEjliaW&_nc_oc=AdqnVGP2TMbkapVgpdXJvQnLFnTmdkX28BY6WvyBNjcLqfVcQr2eS7jwaM1I8b_Q3oo&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXtXI-smdGq_yHLlZkv7rxtsE2YARffkFthh6qRyG8moA&oe=6B290E0B",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/412619384_382236350849586_7345533713034184698_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GHgSmBgyoulVpFsBAPoHD2P_k-BlbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=WIJbjDhUxegQ7kNvwE_i4AS&_nc_oc=AdqPQdpJmo93rCvNHnsIDaubo8LcCYRsL8_AURac3O14itBra6KogKGD7b6j48gGYnY&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV9FNKeA-mDZvICwiNWCk0T1YOiWP9nH9Ol39EE4RcNJg&oe=6B297E8B",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/611264550_17935992126133083_4817975320208564990_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzgwMzcxMjIzNjYxMjE5NzIxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTgxMi5zZHIucmVndWxhcl9waG90by5DMy5BTSJ9&_nc_ohc=VXhX1X_I66MQ7kNvwGZ4OiR&_nc_oc=AdoLXdN9W30HoYQi8YFw18AZOnbgundihZlePH-3iE-NwYqOjgf1WmagJZe9VE3OXTg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWu20jJW7BkdT51Bm_tb2B2EXkOgXiIoOXtOhJobrjyGw&oe=6B290234"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/611264550_17935992126133083_4817975320208564990_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzgwMzcxMjIzNjYxMjE5NzIxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTgxMi5zZHIucmVndWxhcl9waG90by5DMy5BTSJ9&_nc_ohc=VXhX1X_I66MQ7kNvwGVHPm5&_nc_oc=Adq7q4Grfzj2mrIo2TffbEFwsYbmACdrp3NyUxt9W6aw4M_6vPmFh-wg4QhSmK-LIn0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXFpbrOob_8tFegfu55TxTDdBpZM-QWrz1MFhvibKVavQ&oe=6B2972B4"
+      ],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "신작"
+    },
+    {
+      "id": "DgtmlC-FooX",
+      "username": "@jins__earth",
+      "permalink": "https://www.threads.com/@jins__earth/post/DgtmlC-FooX",
+      "text": "jins__earth 12/08/26 신작 팹 타이쿤 차세대 잰슨 황이 되어 반도체 왕국을 지어보세요! 수출 통제 명단에 오른 회사가 웃돈을 얹어 큰 주문을 넣어요. 받을지는 직접 고릅니다. 걸리면 벌금에 장비 반입 정지. 경쟁사가 소송을 걸어요. 합의하거나, \"기술 유출 안 했는데요?\" 하고 끝까지 다투거나. D램은 팔까 쌓을까, EUV 마스크에 덮개를 씌울까. 고르면 실제 업계가 어느 쪽으로 갔는지 나와요. 꼴찌에서 시작해 한 회사씩 추월합니다. Translate fabtycoon.app 팹 타이쿤 · 반도체 공장을 짓고 8대 공정을 따라가는 타이쿤 게임 26 20 5 4",
+      "has_image": true,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/839280732_17911542423542373_6432430870914851523_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GFxoBjJl2ojzc6I-AMPiIu-LlURZbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=KjnxYQkoNgMQ7kNvwELpHNH&_nc_oc=AdrfsP37crlakyoQKrymzxCCG5MZsmE8LWI0Deg2XG3BIqHpzZSlFr8OB3KpfF5y-HA&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVI72G0CNH8dp72v5EZVVm7ylHnrj_YcSTkQbnnIAjBsA&oe=6B297215",
+      "media_images": [
+        "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/6769559823235866940?url=https%3A%2F%2Ffabtycoon.app%2Fog.jpg%3Fv%3Dd6514f&utld=fabtycoon.app&_nc_sid=1d65fc&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_zt=3&_nc_enc=U3vZ0REhd7OP44JbphaIwvwnzAlTKBUF1o8JUk9SVadVLmtfJljhy0U-BSZmx-zMM9GG-ir0kspIVurI&oh=06_Q3_GAYXbv8u5c7n9Azv-uCn_OnC2-HUZHrCIGdIFFGD9--By&oe=6B2578B0",
+        "https://external-sjc6-1.xx.fbcdn.net/emg1/v/t13/13266845158867155510?url=https%3A%2F%2Fwww.fabtycoon.app%2Ffavicon.svg&utld=fabtycoon.app&_nc_sid=1d65fc&_nc_ht=external-sjc6-1.xx.fbcdn.net&stp=dst-png_s42x42&ccb=18-1&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_zt=3&_nc_enc=U9gshYYzWbsYDMoM7QX8UMedx1WEoabbX81KfEk0grNEsci7GLD9hOiRrKaoyX3lUUk3uoJY5p39jbLa&oh=06_Q3_GAdWYHMOKC0hTG3fMpArK2FIoeSNA0XKSC3EYKLzIojad&oe=6B25A1CF"
       ],
       "video_url": null,
       "video_poster": null,
@@ -151,198 +185,126 @@
       "id": "DhATwCIFH5p",
       "username": "@fokeman7",
       "permalink": "https://www.threads.com/@fokeman7/post/DhATwCIFH5p",
-      "text": "fokeman7 16h #신작 #경우작가 #300년만에돌아온천재화가 Translate 5 1",
+      "text": "fokeman7 23h #신작 #경우작가 #300년만에돌아온천재화가 Translate 6 1 1",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/471447488_1668559480758922_2693690934729741932_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GMC3GRyKIiPHi_0FAGyWQSOi6WElbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=zkSIiez_AiYQ7kNvwHgjiKd&_nc_oc=AdpWQ_nsl_Z7WUITJko3g8dm1Xc1K2-pDOsld_gxPgfv7coVwo2G9IWA2PDGFKM7ygQ&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWOGXf64C-wwdA-NDk1R5g5ck_RzpkYgbia99SfGF0_yw&oe=6B291728",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/471447488_1668559480758922_2693690934729741932_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GMC3GRyKIiPHi_0FAGyWQSOi6WElbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy45NjAuQzMifQ%3D%3D&_nc_ohc=zkSIiez_AiYQ7kNvwEqOw3g&_nc_oc=AdpRtkl9JgZFbCmo8KCWDyGdrmw4DOKDoByKn5bze6gx92YJGn5OVOljH9f-o6UBd7U&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV1Gd4kZnbfPWCh6vnuib0SWGOgRdHe5rJ7l5tPegiCGQ&oe=6B2987A8",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958838426_18656804959063170_5422387512868204369_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzMyNjUyODMzNTA4NTE2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzUyLnNkci5yZWd1bGFyX3Bob3RvLkMzLkFWIn0%3D&_nc_ohc=-0AVHLepHrYQ7kNvwHcAJzI&_nc_oc=AdrZ4AxW097nBV_FYPcBOm6naYbtByqcj0mYGJmPOX6Pn6EMj6Th1QiIXvT3fBQaQz0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXbjKNfSDyiXNzMgLGPy4ktWOPYP7a6Rsz1FffN3mQ9og&oe=6B29283F"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958838426_18656804959063170_5422387512868204369_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzMyNjUyODMzNTA4NTE2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNzUyLnNkci5yZWd1bGFyX3Bob3RvLkMzLkFWIn0%3D&_nc_ohc=-0AVHLepHrYQ7kNvwGHpkW3&_nc_oc=AdpNgv-xgZSVVH2NJCgwUB8Ojx8LO72BegKFYKh3zy1cgX6lf14DKWyno6yIdxjjzhQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV52WN383OO0MaUwsNZ1fGEw0wECu7KsWs3qWaLJ1pHlQ&oe=6B2998BF"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "신작"
     },
     {
-      "id": "DgFOrQ9knCV",
-      "username": "@pratyaya_official",
-      "permalink": "https://www.threads.com/@pratyaya_official/post/DgFOrQ9knCV",
-      "text": "pratyaya_official 11/23/26 반짝이는 윤슬 액자를 보고 있으면 집에서 물멍이 가능해~💙 오늘도 고생많았고..이번주 또다른 신작 공개할 예정인데 기대해줘😁🤗 [작품명] 오후의윤슬 [크기] 425 × 599mm [제작방식] 렌티큘러(폴리스티렌) Translate 55 26 5 1",
-      "has_image": true,
-      "has_video": true,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/786060383_18092112938184004_6306992945770002886_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GF9U2i5ErepMrkZAAMb5gxWr8IZXbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=ePFLj8joiSwQ7kNvwGIip8z&_nc_oc=AdojoZDYO_kGUx-Aq2sgVqvMb6kuGmJ52QXClcfH-BrvKCJvp1tSHsgVSqInlBk8RKA&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWoOhxnyKCqtnLF2ORCE8mvI7RkACJAKXAdZ2imd3UvTQ&oe=6B291712",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/919874095_2619465751885376_1409502651593614246_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjY5NzE4NjgwOTA0OTIzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=0gbUPBOdAFEQ7kNvwH4iisj&_nc_oc=AdqI4wlRRsoBDqTI9Zsna3Fzz91WFV6TBduL1CexBXds2NWf20GFiDT8Qxje-wJcieE&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQXFKejmTf6TKM95OrunQKzrTDWvY2jx7gEbeIINwMG5OA&oe=6B2901B4"
-      ],
-      "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQOxTU5BJGowEuRXbjxVw_TMOYiHxwY8Olb4OnSZ5yH1zFNeBfwGBdLX_C2JkIlKLYrkD2uxHehEI_M83hyvsSUSooDZsYgAZkyXnmE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=o5XyRfJ43j0Q7kNvwGiZRMA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxODExMzYzMzk5MzE4NDAwNCwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b6db60682cf7ecd2&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84M0E4NEU5MzEwN0U0RTRFQTg1MDdENEYyNTEyNjA0RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmiMyK_KGQrUAVAigCQzMsF0Az90vGp--eGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U02OuyU8eQqV0PeXv3RGNamjsBzMHP6WQl-VZkKQfvDPX8yTxN6w9HCs6VHEXyHOvWVetd9AaIJbi-gipDkqa4NUqsHZoyT3Jhgnv2afqqDSsqwJhoWUboTUMdo&oh=00_AQWmQZN3V-xpZaWDMKnqnHJnSy3_QayQQhBjA7v1xz4fwA&oe=6B2521D9",
-      "video_poster": null,
-      "_keyword": "신작"
-    },
-    {
-      "id": "Dg8hTwdEhSn",
-      "username": "@areumy_xoxo",
-      "permalink": "https://www.threads.com/@areumy_xoxo/post/Dg8hTwdEhSn",
-      "text": "areumy_xoxo 넷플릭스 드라마 2d 넷플릭스 새로나온 오만과편견.. 신작 나온다고해서 엄청 기대하고 기다렸는데 나는 좀 실망ㅠ 스친들은 어때? Translate 3 8",
+      "id": "DgmwCJ3o_xb",
+      "username": "@seon.xp",
+      "permalink": "https://www.threads.com/@seon.xp/post/DgmwCJ3o_xb",
+      "text": "seon.xp 12/06/26 라리안 신작 디비니티 ㅈㄴ 기대된다 다른게임은 공간을 구현하는데 비해 라리안은 ㄹㅇ 인생을 구현함 선택에 따른 모든 분기별 시물레이션 스토리 짜는거 완전 노가다일건데 어떻게 발더스3보다 발전하지? Ai덕분인가? Translate 5 4",
       "has_image": false,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/515903165_17907884730173853_5337342593149056930_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GL0OwB6dSQVUIJ8-AKI3Nl3PDBJKbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MzcuQzMifQ%3D%3D&_nc_ohc=T1C10KxMaesQ7kNvwHva2Lg&_nc_oc=Adro0ERt4L_5y-fe6N7StUMJgKni_abm2TfZREs9Wbg_kS6qNzAY6qBhq25x_pggo8M&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVrOg25YsGsD9TcSDapof8K5a26dRIgAxBto7XEAz2k-w&oe=6B29292B",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/606484118_17935698228112405_553662739322024552_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GJY2JiQVbK8pbLg-AGiyqPZTAa8HbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=PyvD_avGJXAQ7kNvwE7EC3O&_nc_oc=AdpmU0z0Mn4mCOWqh2TVI9YU2UEEKzMLJM27p_LAK_bNDcRsD4fX9RUla8L9vgWuUtc&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUyCiSnucVlf1QkjERI6EnxKNB2eM8q6exrlhrrJCkrng&oe=6B2975C5",
       "media_images": [],
       "video_url": null,
       "video_poster": null,
       "_keyword": "신작"
     },
     {
-      "id": "DgMP3ixnKtq",
-      "username": "@hanpan.only",
-      "permalink": "https://www.threads.com/@hanpan.only/post/DgMP3ixnKtq",
-      "text": "hanpan.only 게임 11/25/26 안녕하세요, 편집장 한판만입니다. 🎮 게임은 넘쳐나는데 막상 할 게임이 없을 때 있죠. 요즘 신작 진짜 많아요. AI가 코드도 그림도 도와줘서 혼자서 몇 달 만에 게임을 내는 분들도 많아졌어요. 그 와중에 재미를 제대로 잡아서 대박 난 게임도 있지만, 진짜 괜찮은데 아무도 몰라서 조용히 사라지는 게임도 많아요. 재밌는 게임은 딱 보거나 한 판만 해 봐도 바로 알잖아요. 장르 상관없이 그런 게임들을 골라 찾아볼게요. 묻히기 아까운 게임 있으면 댓글로 알려 주세요. Editor · 한판만(35) Translate 4 8 1",
+      "id": "DgkPLJwkk4h",
+      "username": "@nc._.agus",
+      "permalink": "https://www.threads.com/@nc._.agus/post/DgkPLJwkk4h",
+      "text": "nc._.agus 12/05/26 그래도 택진이형이 야구를 얼마나 사랑하며 무엇보다 매각할 생각이 전혀 없다는걸 확실히 알아서 좋았던 엔붕이들은 개추 ㅋㅋㅋ 영원한 우리 형 신작 게임도 대박나자 Translate 584 9 2 7",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/932003515_17997087488852754_9214724627207289495_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GLs_jTcSw8N2QfA-AJf6uws6R_F-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=5wb7fLwMAvwQ7kNvwF-uaHa&_nc_oc=Adr5qyQt53FBhL_PTJP9FehbCLOa95EHsN5uJUBmBdVATFbCSldaZYc1cHSoh6c14LQ&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWXgSwOTojeCBfvnHHOuOTfhTeDJE_YMH7ins0XE4pzQw&oe=6B29325F",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/934071517_17938298415408502_5169431028694500830_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GN3MrDd25eyQybo-AN7FN7whgr1HbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=FlUGFXHmNmYQ7kNvwFvFp5C&_nc_oc=AdqN6LKC9VENahzVZyoKHrK51oVTbmuZR9Nx6hAq6r0TItXwnRsjP70OlOibqdJuAvk&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUMSGxPLPigZjoBLD3KN-hBCcT8EvTM38vL0dbIr9WcaA&oe=6B2971D5",
       "media_images": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/928496191_17871877815678941_3131888335204720310_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODY3MjQ0MzM1NDQ1NjQwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=-Tw0Rg8tmSYQ7kNvwGAzLKJ&_nc_oc=Adp1AV_vdQKdZTox9Kyt36rP5aZxavbIRPQsefPxhdgQuC_-ef3BkRYuAmamHB7Tc60&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWxpVZjrDn0U3aKcQSpD1Rwa85hkTSH0SitGVMsZQLidQ&oe=6B292E11",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/926295219_17871877875678941_492119413589691840_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODY3MjQ0NDE0Mjk1NDQ5OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=zv2DGtTzh8cQ7kNvwH5lHb7&_nc_oc=Ado_skdk6CpAc3A5R4eO0hM4r-tYEU_lrnVOqLJbYtB-_3x_XUTIb3JVIjpLog1Z7fw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXyJfbKgzIBUz71K-Epf_o5bapvgS4VKw8iOrMl-8DLVw&oe=6B29118A",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/934025457_17871877866678941_3943370465903372191_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODY3MjQ0MzMxMjU2OTE0MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=tCvnwEKbfBkQ7kNvwF8fK_u&_nc_oc=Adp8UUwm3vAZk_oSR7Q4WUDb5Dcxl9FVE7n3mmy0JkbOlEbsvzhM9Sf6iSFmaiz7dpg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUNYDfl5CR-NwYqUI9hz5yEYb-yug6f_8Q6EuseNL24Tw&oe=6B290D76",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/932338643_17871877797678941_820171456188623624_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODY3MjQ0MjkyNjc3Njg1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=G-rgA8okGvYQ7kNvwHJr4_1&_nc_oc=AdrV_di5MdKFXgmemVhwuq2Jr_H_Te3m6NTde3g85pjk-QB7rKhLnra7uUQqxchs0L8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWHaQwVG_SRCpPQaG5z2BlvM8pNkOSBcvtcB8S2us9VXg&oe=6B292ED6"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/943747264_17939572980408502_3192755156505561656_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQyNTEwMjM3NjAyOTcyOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=eFNd2wwv8oMQ7kNvwGW413z&_nc_oc=Adp8G5sTAPVdGUjGloGp5G-EM941tDZfAngqv5Qn6C-Uhg_PSqywuOmrTThJCHW0RUo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWN2j1KI9WPhqSg9grBQtcM_VcDyiLygs13fj4uzCnaag&oe=6B298810"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "신작"
     },
     {
-      "id": "DGaf77gyNOB",
-      "username": "@princessmaker.k",
-      "permalink": "https://www.threads.com/@princessmaker.k/post/DGaf77gyNOB",
-      "text": "princessmaker.k 프린세스메이커 02/23/25 안녕하세요. 프린세스 메이커 신작, -예언의 아이들- 개발팀입니다. 틈틈이 블로그와 인스타에 게임 정보와 진행 상황을 공유드리려 합니다. 기대에 부응할 수 있도록 앞으로도 개발에 최선을 다하겠습니다. 프린세스메이커 Translate 2.1K 230 120 117",
+      "id": "DgEX-wIGBwq",
+      "username": "@author_asdf",
+      "permalink": "https://www.threads.com/@author_asdf/post/DgEX-wIGBwq",
+      "text": "author_asdf 11/22/26 이런 거지같은 시기엔 스트레스를 풀어야죠 신작 쇼케 중입니다 많관부. Translate 29 13",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/481600076_993265656118184_3153332561860650971_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GEyitByou5muXocDANtnYAhC48IrbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ywgTCl96NgoQ7kNvwHvuv-9&_nc_oc=Ado8-JTQG4Sn4Bpx_Arsd7Yt6_KzzcTkJ2xA_uyJvuumoRz7RGsWKxXKNJmdr1x3gRs&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWtN8mqtGhceKwRd3gTfq4xGe1xgV5UsmCvOgCvF9xPhA&oe=6B291596",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/450699973_1548576012363470_3199452141889304114_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GMUi3RrO5h-za4AFADK2LInFvGYsbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Fvew4fMl_zQQ7kNvwEHCnuG&_nc_oc=Adrx_8Qad5RtcvtSLMejiE832ydqZvqB5jBkE-nxK-DSLESvJ1Xq_3yBDpr1Q4Rvm-c&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWOLfKsijA4W2g_ZaqwC7ZLa5mGDgmd2gsRIIFvkhkOzw&oe=6B296A9A",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.75761-15/481012720_17846028318422642_8928687215743797554_n.webp?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=MzU3NDMwOTY5OTU4MTUyODMxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLl84In0%3D&_nc_ohc=iZjaCd-RmEkQ7kNvwGngSWG&_nc_oc=AdqMC3ktU5Y4xkiYoU4RmNEdimPnrDtLHqLN3j4AUKRdUAjyCFZaPiJcjLo0zbD9Whw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXf5_w8wSOxFWbqlGka5BjahlRAwQQuHsPHbXAl8JpHeQ&oe=6B291536",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.75761-15/481142260_17846028294422642_3803647890600385263_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzU3NDMwOTY5OTU3MzAyMDI3MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLl84In0%3D&_nc_ohc=OxMaSmbbDasQ7kNvwGYVanv&_nc_oc=AdpXSHk9xwz9itPdzIa3K0rfFmi-x6EXHLmYnc9ueau7AJYiM2_6YB48Se3wNc_V0Vg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXpRKiO3B7pMie12uhOMU8HFZFn3zkhV2Pu_I0fOjXSpQ&oe=6B2923C4",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.75761-15/481090612_17846028303422642_1168675505128000944_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzU3NDMwOTY5OTg2NjgzNzU5MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLl84In0%3D&_nc_ohc=aH7LFI60FJ8Q7kNvwEuz42D&_nc_oc=AdrQiN1Vfk6vcrDU3DKgESVYCDqEieyGQa_e7utHc0jBVq5UoVQGgREjwNOcuI9ImXA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWsGOmK7-nMw0_NAv5MJ2Oq9jo4yBSdbt30DJT649nPRw&oe=6B29221E",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.75761-15/481866978_17846028321422642_1322234262170885157_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzU3NDMwOTY5OTU4MTQwODk1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLl84In0%3D&_nc_ohc=hr6FcxC6uVUQ7kNvwHj0l7v&_nc_oc=AdqZgj1bAV6V3VSwh4696dz2LlFH3MtBUz5xzsm4cDOx4OlH95FK8eqPlF48Cx9kLI8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVEBOrfuMbrMe4pY4eRkxE4aWSgldU3VoINbFNAMo68QA&oe=6B292696"
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/906184143_17992564800117690_3730852722462807627_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjQ1NjYzMzM4MzUyNTQxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjUwLnNkci5yZWd1bGFyX3Bob3RvLkMzLkFWIn0%3D&_nc_ohc=_s6zy12ykzEQ7kNvwH0scA5&_nc_oc=AdqlocdOF7DsXEk3bVsI1qXaE_ML8tB2lyet9PofoAFy_v7szVo38ndptmQdVqQBS3U&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=RLDdUGoiSKpdllxILBD_og&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUT9dZtBa_fQ9ojDQ_zPaatD8JFrQFtd03bgr8tFWAeRw&oe=6B299103"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "신작"
     },
     {
-      "id": "Dg5lrWpFJit",
-      "username": "@clubhouse_2027",
-      "permalink": "https://www.threads.com/@clubhouse_2027/post/Dg5lrWpFJit",
-      "text": "clubhouse_2027 3d 신작 KBO 야구게임을 1월초에 출시할 예정입니다. 선수키우기 , 리그모드, 단장모드 그리고 역사모드 까지 즐길수 있는 극사실리얼야구게임입니다. 최고의 그래픽을 선사할 예정이니 팔로우해주시고 많은 기대부탁드리겠습니다. 아래사진은 개발단계였던 잠실야구장 사진입니다. Translate 497 67 13 86",
+      "id": "DhC22EVmLx0",
+      "username": "@j_makhand",
+      "permalink": "https://www.threads.com/@j_makhand/post/DhC22EVmLx0",
+      "text": "j_makhand 15m 발 시려서 히터 찾는 분들 많죠. 신일 전기 석영관 히터, 25,000원짜리가 19,900원으로 내려왔어요. 리뷰 10,493개에 평점 4.5입니다. 책상 밑에 두고 발만 덥히기 딱이에요. 링크는 첫 댓글에 남겨뒀어요. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. Translate 1",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=bj9SQeeFAIgQ7kNvwHyBMBJ&_nc_oc=Adr_ZHy5Ho0qiUNerd8qiI5AdAERgwA3tYqHGBaoH4bNk1X8iKhWl74hafRSwXSdVbU&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXyQsgj3pE4bbz5QckYLgWbVP5Yc6z6H7hLTZxcffW3kg&oe=6B292E99",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/958296801_17898005136503772_2555223586687133296_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GOFyHjncc1kOJJY-AHCmL15Q_nUjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=lUVOXJ2FblUQ7kNvwF_Fveh&_nc_oc=Adp-OMNni0hC8FEhS7D2_-ITQ6nzuaVXNIj0ZJxF2W5YHWPV4wISs0f4GJGmmGNvykM&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVog8mPKy57iTf2owRZ35elqok-Jo4SpI4NV4kh4doRsw&oe=6B2987B0",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958126538_18099643292369335_4461219148468027070_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQzNDk1MjQ0ODYyMTM3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=jP2gqdW8PwAQ7kNvwEm-5Qe&_nc_oc=Adr8oeOC9s_q7tx2b61cFe_KZW5xl_3WWXS1YvNzt3vUX9Z7I4zh3_zAKhYjNojWnSM&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUBmCQryL2_MRHRQd2EusNsaBXOASf0O6iMlxU1t5tgFg&oe=6B290E42",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958125899_18099643289369335_6240770116086302138_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQzNDk1MDg0NjUzNTQ4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=T8CL1IYB0jYQ7kNvwGcHgOW&_nc_oc=Adr-gz07idt_rVWSkDW5kkTkddjGQxmx82jOHg4mwt2NSJwqwyTQ2PeRI8HL9bk7Tlc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQX9CtYLYRpBnKVwktME0qrtqH7O1y4Onay4aLhLDURGKw&oe=6B290120",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/955173947_18099643301369335_4833903706220319341_n.webp?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQzNDk1MTA3MzAxMjIwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=lmqTW5ruD-0Q7kNvwHY8gsY&_nc_oc=AdqnCrnl3Z6gVlQFKjFig3wNc6x4aAt5NohqsWRpNRO7Is_Lqs5-WF-sKg_2VP7WJJE&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWMuhI5JgevdneEWRo-ze90bqZlMowaiEYVqt3XD9L7nA&oe=6B29121E",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958125238_18099643313369335_7527181334257908250_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQzNDk1MTEwNjQ3NzUyNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=W6L72PGve8wQ7kNvwG1mK6a&_nc_oc=AdoqjJquaKAKI-z_GitzMkMLKj92AcLURMoBOS4UMTMid_0QOuDQ8E2Dqd1U4g3sSb8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVkLVBPvhLm8WFvCb9Y5katcZFnXV9XD6vFwDEi625gKw&oe=6B2925EC"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "신작"
-    },
-    {
-      "id": "DgOYa5xlIuW",
-      "username": "@rcnbn4",
-      "permalink": "https://www.threads.com/@rcnbn4/post/DgOYa5xlIuW",
-      "text": "rcnbn4 11/26/26 [ 🎵쫑파티] 빵~터지신 준호 선배님ㅋㅋㅋ** #넷플릭스 #신작 #드라마 #강동원 #김고은 Translate 6 1",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/559550339_17850886266560495_2709773408121995937_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GIMPWiHvH9hWSWs-AKFC6cSODJslbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=LwvDiyaAZ8wQ7kNvwGRW_q7&_nc_oc=AdqGiYYLTf7LgP3vd3qPyWmlv-7Le5MmajSb0O2xzw3AEdIAjQWB1Jtf8EWGGGnUoHw&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXUCkCJsoFDX0ZcfpQJyRKNoz7H0UssFw8ubmMWvKtrng&oe=6B2902F7",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/932921256_18063405767799208_4919539638743740321_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTI3MzMxNzY1NTY3Nzg0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5EOSJ9&_nc_ohc=VQwfA7md9NUQ7kNvwEGF6Ps&_nc_oc=Adp1b8MlaBXt_hL160_pTZNHKHrQ2jhEmeXGiXx64RRd2fpULjBBxKhkwsnVpgjsvUU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=bsoIt7wE70jBdoloZ6N1SQ&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVV-vB0U6jW803NLfeUUQWtuNxSOjAB_u5Y5cljmxC6Dw&oe=6B2922AC"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "신작"
-    },
-    {
-      "id": "DfhZCiJGFtS",
-      "username": "@jinisoop",
-      "permalink": "https://www.threads.com/@jinisoop/post/DfhZCiJGFtS",
-      "text": "jinisoop 11/09/26 리뷰 하나 없어도 한 개씩 주문이 들어오더니 어느새 네이버 첫 페이지 2위까지 올라왔어 😆 들꽃과 마포장의 조합이 예뻤던 걸까요? 너무 기분 좋은 일이야💕 알받+상찜 같이하자~ Translate 48 64 22",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/629786482_17854560918664328_6093002624388844626_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GHLHiSWIdC3poG4-AFJMONKasY5UbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=jlMndWlBoDYQ7kNvwG-iE_9&_nc_oc=Adou9Pl6Wo2w4EEzK9G-RCVghs7Qf9hB4syO0GsKkUlT-7_C73CpxdYRP_zRjofyTAA&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXDRuUPyXAqfQaZ7P8y0HPUBejxnts9BxNv3pwlRk-r0A&oe=6B292AE2",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/893275389_17911961718664328_6433437282273800129_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjYwOTIyNTIyNDIzOTg0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ5Ni5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=Tw3UwJjmTigQ7kNvwHd_vxd&_nc_oc=Ados9vFUm0LdoqvbzbPRm8PGFCxFxxi1p3LDpzzgPmwpV44F6R6rK5wEygjyi-PKj60&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVlk7aLxzu9JGSce8rUyl-P5dpEgY7PnbBpFigvx2gSNg&oe=6B290D5B",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/900714744_17911961736664328_4665263635735271949_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjYwOTIyNTIzMjY3MTgxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjk5Mi5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=ispdvHeUyrUQ7kNvwERPXoM&_nc_oc=Adp2rQThVmPqKPLCTfn2oEf_Up1bpjIeYhIthGhGDwFnhS_Pk9sf0_T4QqdsEaoj8PU&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVIrFEov8yIwPg0MEkjOfmXzqN26wBHTOXjhMx3-w4NsQ&oe=6B29219B",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/890020985_17911961727664328_302544299509420397_n.webp?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjYwOTIyNTMyNDk0MzY0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNDQxLnNkci5yZWd1bGFyX3Bob3RvLkMzLl84In0%3D&_nc_ohc=MFnIUsReaAYQ7kNvwFBpFbD&_nc_oc=Adot_lxELxLal0w-bppPubx_L9B1_C79oul22yKxLmQf3Ctvwzly2cCI8RoElOqaB_o&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWJaUKvpW1SAkKUvI7lou6Rt3maL6HWE2llWDTcaZs9Wg&oe=6B291853"
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/957892755_17927558037241675_2827593938862919674_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDA0MzgyNDYwNzUwOTYyMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=iMAQsfrcKmoQ7kNvwFeSohe&_nc_oc=AdrvJEtMdWvCxuVaqNupWgWHZOGhoFat2Rjdqeh7QmcpJ6-UO0OdjjHIpMgU-87cTl4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVsMldtjT9swZPSVybVh0r9dLw1UK7_tCyNKB0ykgXB3w&oe=6B298824"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "리뷰"
     },
     {
-      "id": "DgnFBbmkv4H",
-      "username": "@salaryjipsa",
-      "permalink": "https://www.threads.com/@salaryjipsa/post/DgnFBbmkv4H",
-      "text": "salaryjipsa 스하리 1000명 프로젝트 12/06/26 첫 인사글 쓰고... 그 다음.. 뭐해야할지 모르겠는데, 그래도 뭔가 1000명 되면 좋을 것 같아서 주제 걸어봐🤭 스하리 1000명 프로젝트! 스하리하면 나도 열심히 반하리하러 갈껭🫶 Translate 111 181 81",
+      "id": "DhCfm0NklCL",
+      "username": "@solbat_story",
+      "permalink": "https://www.threads.com/@solbat_story/post/DhCfm0NklCL",
+      "text": "solbat_story 3h 30~40대 남자 손님들은 리뷰 진짜 안 쓰더라. 가족 단위나 여자 손님들은 그래도 써주시는데, 나도 30대 남자다 보니 이해는 돼. 솔직히 음료수 하나 준다고 폰 꺼내기 귀찮잖아. 그래서 '내가 손님이면 귀찮아도 뭘 줘야 쓸까?' 입장에서 이벤트를 계속 바꿔봤어. 참여율도 매달 따로 계산해 보면서. 답글도 이틀 텀 두고 4문단씩 직접 달고, 인스타도 반응 터진 릴스만 골라 소액씩 광고 태우면서 3개월 정도 굴려봤거든. 그렇게 하나씩 손보다 보니까 9월 33.2%였던 리뷰 참여율이 10월 35.5%, 11월엔 38.1%까지 올라왔네. 다들 3040 남자 손님 리뷰는 어떻게 끌어내고 있어? Translate",
+      "has_image": true,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/810350965_18105991895015143_6611242114484151674_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GHX5TDDnXjW-TVNAAHol7t2s2b9bbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=LLi8OaklgDkQ7kNvwHzPbnV&_nc_oc=AdqaWTkKXOpInrSnIfVgqY-wRYZ3in5kgjPf0rMb8fw7BAEksCenobOdcap6-XS_nyI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVt533DwZNoMj1LzJIQtzWrN3eBAYTk4Gw2d7ugVpy-Jg&oe=6B2967E5",
+      "media_images": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958125982_18127823981015143_3803192947559453501_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mzk0MTYyMTQzMTA5NTQzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuODk5LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=xyAbZ1Q7MqYQ7kNvwHcXvGN&_nc_oc=AdrmOGgNIaD5M2Sq2ZSJkbdQjmoSF-s4glHOhACk1G4RMw63QG4m3uJOUVvKLCb0GPw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQU0CUA0eZVhbrWNNkS-z-c6nxgfApgwbXdE2DAFJrd4wA&oe=6B2986C0"
+      ],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "리뷰"
+    },
+    {
+      "id": "DhC3HaUHcKh",
+      "username": "@jongnojungang_pharm",
+      "permalink": "https://www.threads.com/@jongnojungang_pharm/post/DhC3HaUHcKh",
+      "text": "jongnojungang_pharm 12m 속보 속보 종로중앙약국 리뷰 1000개 달성! 리뷰 1000개 달성! 만 4년 조금 더 걸렸다 Translate 20 3 2",
+      "has_image": true,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/710478286_18084701687154098_4800286467683234483_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GM4JWSqyhe678D9AALOyX-4bC55CbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=QJ59UgdNguEQ7kNvwGcLj6c&_nc_oc=AdoTkwSJkyjpSNlLORZuNyXry5szZS6CMbDz0jzIoKudjG6Pp9I7qtpUqgrVsahsVNs&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUfBJUdOYstZA-1MoOuc5oogx5telarGnDyfvCI4p1tUA&oe=6B298E93",
+      "media_images": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958163540_18134686381844702_5423676459798499648_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDA0NTAxNjQzNjA5NzY5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQwMC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=i96Eq1IlFVkQ7kNvwEa49eA&_nc_oc=AdpREVRpBeRFqEyYwMbPxgKOnA-ghBj_hezWQOIVTRiyTqmXWlq2-IxtJMUGgaJpLsk&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXGw5_e0eoLaGYuCIJ4BKCmoji6NX02sS3c6letJ3LbHg&oe=6B2998F5"
+      ],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "리뷰"
+    },
+    {
+      "id": "DhC3HavHdMz",
+      "username": "@jongnojungang_pharm",
+      "permalink": "https://www.threads.com/@jongnojungang_pharm/post/DhC3HavHdMz",
+      "text": "jongnojungang_pharm 12m 리뷰 수시로 눈팅하는거 저만 그런거아니죠?😘 Translate 2",
       "has_image": false,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/775667270_18091027928137315_7572743080167631951_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GEa_Oy5jPketsUVAAE9ssJS1yRdpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=FbDzXb3ye9UQ7kNvwH6c7bq&_nc_oc=Ado0FML-dfYUg_eVV57c3O72C0s5-Y-DhunZo4WQTrHXbhklT4Wxx4b30wTD6asFRXw&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXXJNBJmvnrX0-k8PA56xxM8Bw3gd8U9N41jFn44vwwnQ&oe=6B29136D",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/710478286_18084701687154098_4800286467683234483_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GM4JWSqyhe678D9AALOyX-4bC55CbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=QJ59UgdNguEQ7kNvwGcLj6c&_nc_oc=AdoTkwSJkyjpSNlLORZuNyXry5szZS6CMbDz0jzIoKudjG6Pp9I7qtpUqgrVsahsVNs&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUfBJUdOYstZA-1MoOuc5oogx5telarGnDyfvCI4p1tUA&oe=6B298E93",
       "media_images": [],
       "video_url": null,
       "video_poster": null,
       "_keyword": "리뷰"
     },
     {
-      "id": "Dg_1-OXkVXX",
-      "username": "@desk.note.40",
-      "permalink": "https://www.threads.com/@desk.note.40/post/Dg_1-OXkVXX",
-      "text": "desk.note.40 20h (광고) 아침마다 계란 삶다가 출근 늦는 사람 있지? 매번 계란 삶고 식히는 게 귀찮아서 들인 거였어 껍질만 까면 되니까 출근 준비하면서도 먹힘 흰자는 쫀득하고 노른자는 촉촉해서 애가 소금도 안 찾음ㅋㅋ 15알 9천원 아래에 리뷰 23만 개, 평점 4.6이더라 Translate 1",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/937583490_18174679138467519_645019316602077404_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GIJj4je-fvQ9xpFAANwAVaemkfMIbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=q3hY8ThRKWQQ7kNvwEWkQUj&_nc_oc=AdrZifWWA2t6JmG-v-Vqaz47tE9nKHn9an7L2cM86nqvCLFlFHaOQI3pAuRiWd_V56o&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUMwwsamjPlKtE46Eaf3_nUQD96sE-mpavIMTk5lF1XPg&oe=6B2918CA",
-      "media_images": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/952520769_18176144923467519_7581878228302864251_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzE5NTUzNTkwODEyNTI1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuODk2LnNkci5yZWd1bGFyX3Bob3RvLkMzLkFTIn0%3D&_nc_ohc=s78kCIdWyP4Q7kNvwG_VI4Z&_nc_oc=Adp9sJ7DQ-RX6o11SZizTyn5Q42dCOxq_N5TbV2km0pYJ4IPhZKfQ_Q9OcVajzBBH_8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXdlQRviqgqFTHGfqHd7tCvYM8U5uj4K9QUzbl4nj72XQ&oe=6B290BA7",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/956580187_18176144914467519_8767764095033401193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzE5NTUzNDQ5OTAyOTMzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTAwMC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=8cq8YlA2BZkQ7kNvwHRHbu3&_nc_oc=AdptovQ8ArljrHxmVEmO6VrLQh_WqsBKMXQTWaPtIcM0nFYBffc3DTbeDrOnOvuemj0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVQbfrmoh6DiqAo0cyUrmM-Np6pyufw076IFefYOTwpWg&oe=6B293371"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "리뷰"
-    },
-    {
-      "id": "DhANj4Mkr90",
-      "username": "@gmlroddl776129",
-      "permalink": "https://www.threads.com/@gmlroddl776129/post/DhANj4Mkr90",
-      "text": "gmlroddl776129 자영업자 이야기 17h 감성 미쳤다… ❤️ 손님이 올려주신 리뷰 사진인데 사진 한 장에 낭만이 가득 한참을 보았어 추운 겨울밤 작은 불빛 아래 따뜻한 뼈해장국 한 그릇 크~~ 👍 낭만있다 😍 30분을 달려가서도 따뜻하게 드셨다니 내 마음까지 따뜻해지는 기분 흐뭇 감동🌸🐷 누군가의 소중한 일상에, 누군가의 낭만 가득한 여행에 우리 꽃돼지가 함께했다는 게 참 기분 좋고 감사하다 이런 소소한 행복에 오늘도 감자탕을 끓이는 이유를 찾았다 😊 감사합니다 Translate Guitar Peace · Lance Taber 16 8 6",
-      "has_image": true,
-      "has_video": true,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/868361574_18149248318533783_7540511755329844443_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GGYlwjOXcPcqpXpAANu0F3l9R6VobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=jY20I2oydscQ7kNvwHFB6p6&_nc_oc=AdqGreGwaSDMjUkrP5pLRSdEQLkZnF-wOtCxayWWZrtPpMp4bIpoYrxi0nbo_d-Xcu4&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXRgH8VnNmo09Og0IhWLs2LLKQtzK7xZFVYjtwGcnlCoA&oe=6B290740",
-      "media_images": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/957943957_18160045330533783_2062114472714014380_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzI5OTMwNDc2MDI2MjUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuODYyLnNkci5yZWd1bGFyX3Bob3RvLkMzLkFWIn0%3D&_nc_ohc=JZuh6rwOXr4Q7kNvwG_-3gB&_nc_oc=AdpehUGM1ni1l5edYdNqGMtqpMfRZ5FyWxRITro1Pd96wYoa2pbAIqDvoqC39wyzO8o&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUYn9ApfQFLuYb-Ab7ezjoMTVQf-pkvhLY_VAfAHDcq6w&oe=6B291215"
-      ],
-      "video_url": "blob:https://www.threads.com/daf99439-00be-483e-81a5-ae64a00aa258",
-      "video_poster": null,
-      "_keyword": "리뷰"
-    },
-    {
-      "id": "DhBCKiMkzZg",
-      "username": "@gongganjari",
-      "permalink": "https://www.threads.com/@gongganjari/post/DhBCKiMkzZg",
-      "text": "gongganjari 9h 스친들아!! 드디어 내 쇼핑몰에 첫 리뷰가 달렸어🥹 그것도 사진까지 정성스럽게 찍어주신 포토 리뷰야! 얼마 전 상품 사이즈 때문에 전화로 문의하셨던 고객님인데 더 큰 사이즈가 나오면 또 주문하고 싶으시대ㅎㅎ 첫 주문 때도 기분 좋았는데 첫 리뷰는 또 다른 느낌이네. 몇 줄의 리뷰가 이렇게 큰 힘이 될 줄 몰랐어. 오늘도 육퇴 후 열심히 달리는 초보 쇼핑몰 사장! 스친들도 첫 리뷰 받았을 때 이런 기분이었어?😊 Translate 2 3",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/939628794_17916690066665796_8170322035047691871_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GPqYAThEcfl6Iqc-AF92kEea0GJxbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=mvKESke1PuwQ7kNvwGoVZlr&_nc_oc=Adp2_A4C4K0I0G8t-7ty73fNgJIgHwU8mL0CgYaQHB4lsnjoMaNjQi6Ve5clgMpvyCk&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWvXLOaoTMou8AcwidBbe74hYS8BTGb3fq2b9cj9Qoz_Q&oe=6B29240D",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958291362_17918864454665796_177803138420557377_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzUzMDY1OTYxNjE0Mjk0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BTSJ9&_nc_ohc=7wdOE4S0ufYQ7kNvwFxwUJe&_nc_oc=AdoPktuWoH2haMYb602nrjYmGIAUff7Wxty0-8isc4z6sy-bwLu5ipqYe8kfuNknGOE&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVdcX8yIGd1usYXxhjjsi57OxSynbHV0xksXhGsKNgSKg&oe=6B292160"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "리뷰"
-    },
-    {
-      "id": "DguDyv5mE_P",
-      "username": "@toris_sw",
-      "permalink": "https://www.threads.com/@toris_sw/post/DguDyv5mE_P",
-      "text": "toris_sw 12/08/26 정신과 의사입니다 병원 갈 때, 리뷰 다들 확인하시나요? 도움이 되셨는지 궁금하네요 그리고, 업체를 쓰는 경우도 있다고 들었지만 어쩌면 리뷰도 내 생각을 드러내는 글인데 남기신다면 어떤 마음으로 적게 될까요? Translate 66 79 3",
+      "id": "DhC34zNGFb8",
+      "username": "@dragonmountainking7",
+      "permalink": "https://www.threads.com/@dragonmountainking7/post/DhC34zNGFb8",
+      "text": "dragonmountainking7 5m 160g 군용 핫팩 20개가 15,000원, 개당 750원입니다. 표기 지속시간 15시간에 무료배송, 리뷰 8,644건 평점 4.92입니다. 30개 옵션부터 사은품이 붙습니다. 가격·구성 확인 링크는 첫 댓글에 두었습니다. Translate 1",
       "has_image": false,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/191074594_212653430494236_6693817925130890117_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GCKRYwscVC88aMEAAIWrkQLwN_VcbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Erf5lUNtrc8Q7kNvwHpIHsQ&_nc_oc=Adp2XzbP12GzQKNVSefS1cIHSW5me4ntvZ5k0TAGDvAvlJOUTA443xw-CcJUwZ9nBVI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU3P8A54U4DR7TIDFNEUm9vSni5ugaYFo-7YlpFvVHM1w&oe=6B290B93",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/957091963_18100545662169030_4903636044182163339_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GHsQDDnGL2_yWU5AAIuPR2kANw1EbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=OxP8oMV9bxIQ7kNvwGE1nxg&_nc_oc=AdqA7foyEO2mt2_J0nwQUQAu1jnZkZYRb2VXEQs5urJyQh7kZhhY9l6Z-z0GN6_fCFM&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXa61V6TNwGW5CSFV-Pyz7Pgw0Fp_Tc76nevAuImGe_sA&oe=6B2976AC",
       "media_images": [],
       "video_url": null,
       "video_poster": null,
@@ -355,40 +317,102 @@
       "text": "place_joe 네이버플레이스 11/29/26 리뷰 이벤트 처음 하던 시절 기억나세요? \"리뷰 써주시면 음료 서비스 드려요\" 이 한마디 꺼내는 것도 눈치 보였어요. 사장님들 반응은 대부분 이랬죠. \"글 한 줄 써주는 건데 서비스까지 줘야 돼?\" Translate 9 3",
       "has_image": false,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/451063291_1061985132158093_5150943950180301792_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GPut4hqNHI_u3sUDAOC7cVg71HtHbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=UunrwkbSsi8Q7kNvwEDTv7s&_nc_oc=AdolopScO0Asoh2Tzu9SfdZj5d4UJxdI3UtJONBPcqP6B4ngY3jdAx7cfQirqyHAXSQ&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV7aFuQTMS96Apd4tuTjpvm2_Bn3_5mHnMlNFW4SDHPAA&oe=6B293593",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/451063291_1061985132158093_5150943950180301792_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GPut4hqNHI_u3sUDAOC7cVg71HtHbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=UunrwkbSsi8Q7kNvwH557rg&_nc_oc=AdqCSYNoEU5cuSirwyIOH232G_1v2M1BX_LMVh-Oew3h5JCzzFCv_Er8k-BhbL7JuEw&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVuMkSS36WKvUBoGojHeHoVxl3lXlG5S7t9X3KSHIMClQ&oe=6B296DD3",
       "media_images": [],
       "video_url": null,
       "video_poster": null,
       "_keyword": "리뷰"
     },
     {
-      "id": "DhAYI06kcuv",
-      "username": "@mugane_zip",
-      "permalink": "https://www.threads.com/@mugane_zip/post/DhAYI06kcuv",
-      "text": "mugane_zip 15h 크림치즈설기 먹어본 사람〰️🖐️ 떡이 쫀뜩하고 약간상콤한 크림치즈가 넘 잘어울리더라고 📢 스하리 = 반하리 ❌뒷삭 네버에버😉 내 인스타도 놀러와줘! Translate 50 47 34",
+      "id": "Dg1_s5zoKFb",
+      "username": "@phillyburger.land",
+      "permalink": "https://www.threads.com/@phillyburger.land/post/Dg1_s5zoKFb",
+      "text": "phillyburger.land 스하리 2000명 프로젝트 5d 요번주 5일동안 찾아주신 고객님들의 리뷰 두두둥🙏🙏 우리 가게를 찾아주시는 단골분들이 이렇게 많다니 항상 진심으로 감사해🙏🙏 보내주시는 사랑에 보답할 수 있도록 앞으로도 최선을 다해 맛있는 수제버거🔥🔥 최고가 되는 수제버거 맛집으로 되볼게 스하리 = 반하리 ❤️ 힘내는 12월 되자! 🔥 청라 수제버거는 필리버거앤 Translate 50 65 33",
       "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/941529477_18100175723168559_1645015077406062170_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GIWZHjgvA1qQA05AAFo280p-RNQWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=Mm9MooHwvQQQ7kNvwG6q8DL&_nc_oc=AdrQHwQJuJCiLYvBA5pGLtHMPzthHk4HTk_qtcGgc90rqJWgMOwQotGLUQgdbC1tmog&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXItG_IEWhDgoRZcfnIhrZIQO57vw0sJ6TjwVXwbtlNyg&oe=6B292E58",
+      "has_video": true,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/670434115_17917681443348318_3023869966496131111_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GEMD9ideH6FNCag-ACdo_Z_28fYpbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=X2FkrwYDuQwQ7kNvwHvAOAX&_nc_oc=Adr7Y_Sp6vLe6cpMzjXJF_gwE8K7v0ag2rLrTggYKi8fZNW3assacgWmRzkutzLp7r8&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXgT_f_huJzf7n0wHMwbQkjbRuBptGtQBqQRreSe0YmDw&oe=6B298BE4",
       "media_images": [
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/957871593_17862938769697198_63849413370091971_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzM0NTgyNDMyMjczNTAyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjU2MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=4Wan0FEwcboQ7kNvwGY_wLa&_nc_oc=Adr9VgePyLaGzEV7NcM0VFBrGE6b-mxOo7iVS9WjRhmNiM3IrKKVUTzC-4XAgZxQpxg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=BjWnDdFEVR8Kni-M_J2JYg&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXXoKAHKszwIHLRLpJhnta6DGldopc6jnjNrs36bXS5pA&oe=6B291D40"
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/952329625_1190933016824624_5762049661165461108_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDQyMzIxMzU4OTcyNDY4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=orP6TOGzJdUQ7kNvwGz3rYQ&_nc_oc=Adq2CjPR39E_8UTaeD6xFekiBfeQODnrL8dhui02q0aOg1vVCWlB6Im3O3NZeTomsFY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQVan1Rxa9apT2bVdxPzYjQ36UC4zDWUDnVC0rvgTiXh7g&oe=6B299AC5",
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958142322_17957152344348318_9071763898503480263_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDQyMzE3NzUyNzYyMDE1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=rfRG0wqlbcUQ7kNvwGfU7Bp&_nc_oc=Adr2UHCL9KQRgFKKJUg5d0BQm3vx1qOiLbS8Hn1_gVd462DApTfveYusslQCrndLBqc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXOiUESKK9Aq1Bu0PZehx3pZFGg-nM3re1IHNOYrcs5mw&oe=6B299783",
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958142126_17957152353348318_4083558833813844311_n.webp?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDQyMzE3ODE5MDIyMzY1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=HphQRo8UAjwQ7kNvwEjSZEi&_nc_oc=AdoRbMncOf_ro5t6jHv5p5bjS5XUf4wdYCZGSwa-fgTJIJuW-_MPx8B4wnoLlHxZRTQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVgacIH5-iC3nFwYBEe63o_KSPq5EfTmIpkFhQWEFEeCA&oe=6B298526",
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/945692501_17957152434348318_2786081587997223065_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDQyMzE3OTg2ODAzMDEyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=sKvEegZ8An0Q7kNvwG1NH7v&_nc_oc=AdoRhYfndz8B4PMyRgvFwkRA-fcH1MWjuFrFdjwEVOoqrKc4fgyElqtnDno6ueYQ5-s&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWRLB3Dud-V9li3Z2hinxybVDjxc9iaadw5LcmTrANpkA&oe=6B2993F2"
       ],
-      "video_url": null,
+      "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQMflTSMu0byPjmSThdK7_uuEeH_aqbz4yGJxTQidAOHlgru9VJngIPFwPh4JwnHTzJb7lMzImZBtXbTlRVqIGnf92zWg0FSBXEf5HE.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=c1iDvHtBGusQ7kNvwGJTA7o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0FST1VTRUxfSVRFTS5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk1NzE1MjYxMTM0ODMxOCwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8299d15993d3e651&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wRjdGQ0E4NDQ4NkE0NjNGOEY0NDk1MUZGNUVDRkE0Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVFNEZFRTM0QTg0ODRBMEJCREQ2OUQ4RTQ0NEQ5N0E0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8vZ3p7PvlPxUCKAJDMywXQBSIMSbpeNUYEmRhc2hfYmFzZWxpbmVfMV92MREAde4HZeieAQA&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7aZG7WJqqXtg3x87LUPAqCD5Z_ZIvFvIf5fJBOmmReqNOco-wbtqM5WRvlSnr5Sj3mRvUSpqOJ2uLhNtUtuZqg-Y4_mjWf-S5KRhi-ApvKuX6xLGNBzoo-Goeg&oh=00_AQUqc1VO7mXFG_mN4-Qapy4uxCuFCzBMFP_SUdn1eWOtLw&oe=6B25875F",
       "video_poster": null,
       "_keyword": "리뷰"
     },
     {
-      "id": "DgMUJEgGXoD",
-      "username": "@dhworks_games",
-      "permalink": "https://www.threads.com/@dhworks_games/post/DgMUJEgGXoD",
-      "text": "dhworks_games 게임 개발자 11/26/26 코딩 1도 모르는 비개발자가 스팀 게임 1인 개발에 도전 중입니다. 얼마 전까지만 해도 배경은 네모난 초록 나무고, UI는 누가 봐도 AI가 만든 웹페이지 같아서 최근에 파란끼 싹 빼고 중세 도트 느낌으로 전부 갈아엎었습니다. 개발은 AI 도움 받으며 배우고 있지만, AI 티 나는 그림들은 최대한 걷어내고 사람이 만든 도트 에셋이랑 음악으로 직접 다듬고 있습니다. 스팀 출시까지 1인 개발 성장기 여기다 솔직하게 기록해 보려 합니다. 첫인상 보시고 어색하거나 아쉬운 점 있으면 편하게 훈수 부탁드립니다! Translate 48 62 6 1",
+      "id": "DhA0pNAksqZ",
+      "username": "@_on_____on_",
+      "permalink": "https://www.threads.com/@_on_____on_/post/DhA0pNAksqZ",
+      "text": "_on_____on_ 19h 아 달돈 찐 리뷰 궁금하다 개선할점 개선하고 유지할거 유지하고 더 더 발전하고싶네 달돈 다녀온사람 후기좀 저만 볼게요 (2026년 6월 이후 방문자 후기 듣고싶다.) Translate 16 14",
+      "has_image": true,
+      "has_video": true,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/929482385_17995886649113934_853155915314204199_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GJHGZjdOfSPfKe8-ACeOU_bIBNcLbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=XJ3yTzNNsMwQ7kNvwHIAOEj&_nc_oc=Adr5Eb2d4kRe_VIx3AydU29YTDRkwT8UXar1X8av4nhMW7F3-IGLBS_e138cGYzZ0WA&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWUNNzLpsasxnenWcuLkBFbEM0tzEXvwPWNFOU38KiA6A&oe=6B29740D",
+      "media_images": [
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/961633624_17998339398113934_1965277715013740499_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ3MDc5MTg1MjQ0Mjc0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=bDnapK6MeD0Q7kNvwGNoH5w&_nc_oc=Adr6es7miK-muUy7YjkqpdnXJSh181jJTmDPMyRa9cxV3kADXUSGI-2cEt6UUuZ5N18&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUGr_CGylxQlpsf10Z5Q2t3EG5lm5dXEAZpOyBj9fU62g&oe=6B298E64",
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958760951_17998339470113934_725814916560951525_n.jpg?stp=cp6_dst-jpegr_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ3MDgyMDkxMDY2MzY0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAyNC5oZHIucmVndWxhcl9waG90by5DMy5BQiJ9&_nc_ohc=k2SmRzQo_AYQ7kNvwE8ySFP&_nc_oc=AdoFuxCfsNsNK-9KWeLkn23ROGG3GNPMpotBOKRYqfGwZOgdCs13-FEZ30aGKvhoQpQ&_nc_zt=23&se=-1&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQIAAAA&oh=00_AQVnqUU16Jx3HWIOXvAQomSTh4B4tH110z8-AGSXznD2rg&oe=6B2976E3",
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/958163552_2084418959181637_3364515273919119557_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ3MDg1ODk0OTMwMTU4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNjQwLmhkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuZSJ9&_nc_ohc=pULWki7QVBMQ7kNvwGX09f3&_nc_oc=AdqEa7e3shbpNE_3tJvg6wKf9rmrCYsepsaL915cWXrwcYQb3caV0btjsLrrykjfrvg&_nc_zt=23&se=-1&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUKJQIAAAA&oh=00_AQUcFZke-mP-nxfaGkGIcjOoI4zlkNUqS2Tc1UUV6LIicA&oe=6B2975AD"
+      ],
+      "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQOGrLefjneBP8GQnF93aOxZDqd4DDJRqvCe054IVkYjs9wBcCfg10l6kpqFV6-D3cfyQBhmnVPoMIRgiCE4v-PPKO3t8YOAZ-XFT6s.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=9nKeBLrLvQIQ7kNvwFh3yqY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0FST1VTRUxfSVRFTS5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5ODMzOTUwOTExMzkzNCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=87c09fdc786b5354&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9DMUU5NTE1RjBDOTY0MDdGQjVBQjA5Q0IwMzY3N0M5RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I2RDZEMEQ2RkFGNzRFRTlBMEU0NEYwNDc1RTYzOEVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACac0eaPn9n4PxUCKAJDMywXQBJmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAde4HZeieAQA&_nc_gid=LOPUV9HicS21DBXufzid7g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0NXXXd5ftkrPv4dU7bJtCIJEs59_X2HBr57UUiA2peSfR078i-ilREasMmd46oaskf95QC-LS0t3qUm_RKD1k8yCOKy-GFnOTr2GJVwzyAuP6X0QtbQBmDaPcA&oh=00_AQUtmWqQINXGQoFY4_V68LFUfmD88d9x6tOXIW3h6Gm0QQ&oe=6B259656",
+      "video_poster": null,
+      "_keyword": "리뷰"
+    },
+    {
+      "id": "DYhisZakZBx",
+      "username": "@gimjjanggu29",
+      "permalink": "https://www.threads.com/@gimjjanggu29/post/DYhisZakZBx",
+      "text": "gimjjanggu29 게임 05/19/26 나보다 게임 많이한사람 없겠지...? 나 스팀 2005.9시간했다 까불지마라 흥 Translate 109 200 1 35",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/959002111_18200920924396173_7104822882558531244_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GP81KTmNmkgipKlAAKzW98rEZplibmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=-YSsL8vY5fUQ7kNvwEVXpc3&_nc_oc=AdpL6V4s2h16HvCCGkZVrikwjQOzk4mDtUvjeVur6zOBTxR2ecmrAqUVuT3nFUpEMfo&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW4zpE-APK3ykFKV4GfjzLlnwNj40lxveYnqtisjlOzPQ&oe=6B2933C9",
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.2885-19/416859058_155098961030197_3747228833527863772_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GLLD2Bg1LHrKD40AANyZhzrF1AA0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=M4jdoguP1WAQ7kNvwEAam6x&_nc_oc=AdqN2IhI33EFoCNkTolaKXBQfVsBEe654fdSC4JR15OcvQCnvO4gv0o_cR9GM_mASFI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV8UgcQEl7IRv5_zQGAIPULLFw5s0ZJ6wR35aYxsEJghA&oe=6B2967CD",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/902949128_18198504034396173_394980015050474345_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODY5MTI0MzE1MzU3Njg5MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=Ttvs-zZiJjsQ7kNvwE5bqig&_nc_oc=AdoV_x1mkX3zpx4496kNrByqub6a1F3mZO68VXRnBJ9t-fECT3DQykovyHWPxxgAjYc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXZuf2bJ01OdKsA4rJ1MxTpUVyf1guDQaZqshwOkV7D-Q&oe=6B29235D",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/923676843_18198504043396173_5729484838660616520_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODY5MTI0NDQ5MzU4NzAwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=PQLKgvuziVUQ7kNvwG9ROHT&_nc_oc=Adr29AJmmptvMoxNqmhpyv4_RHE2t01a6IFDfzGJx_RMAhVX6bRy_HDVVCGYK24EkT4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVk8gvr7_Lb-VjHAVRLMaAGlgkkiIRJehQz_7bW35ubTQ&oe=6B29035B"
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/702273113_17952241263135975_3353741682609725988_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkwMDU1MTMzNjgwNzIwNzAyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjY3LnNkci5yZWd1bGFyX3Bob3RvLkMzLl8wIn0%3D&_nc_ohc=A7KOXzQWfzcQ7kNvwHZGnUA&_nc_oc=AdosgRrgrJ83rksiRPqJaSSPxZ-hhEq1a5Z2t9a0-RRWbjmgyEqSJeFKEPCcUlD8tEI&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXXv3H7dlMGlCGEu0yq0cX7enRa7xrg3SD0xS4OYRL6Fg&oe=6B298013"
       ],
       "video_url": null,
+      "video_poster": null,
+      "_keyword": "스팀"
+    },
+    {
+      "id": "DbXFr6EiRyh",
+      "username": "@lllll_llllllllllllllllilll",
+      "permalink": "https://www.threads.com/@lllll_llllllllllllllllilll/post/DbXFr6EiRyh",
+      "text": "lllll_llllllllllllllllilll 07/28/26 스팀게임 같이하실분!!! Translate 67 34 1",
+      "has_image": false,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/532490596_17936071062066461_1061358118011653558_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GGQpvR8dFVL4wrg-ALbNj8OVs7oObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=nu5NE50-_CkQ7kNvwEqYKVp&_nc_oc=Adpywg6ivMOJjNhhesPbgPvyVN4UsT3XG5EFWIDz6VLsx_8CBeULO95YT8erNJVDeg8&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWo-li54Z7dDIrtx67CsHPUC0JjCawU493uC-HI8WeYNg&oe=6B2981A1",
+      "media_images": [],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "스팀"
+    },
+    {
+      "id": "Dfq0JcEGdOA",
+      "username": "@optimaarchgames",
+      "permalink": "https://www.threads.com/@optimaarchgames/post/Dfq0JcEGdOA",
+      "text": "optimaarchgames 게임 11/12/26 출시하고 2시간도 안돼서 스팀 인기 신규 출시 게임 맨위로 등극했네요 정말 감사드립니다ㅠㅠ Translate 437 61 14 46",
+      "has_image": true,
+      "has_video": false,
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwHi90dq&_nc_oc=Ado_2MRwEWRYWt46xsgcRZSJrwK7uAVagTUVxYHiEmGH9QKoHZISvTOQqgFrqY0UpB8&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXY-1lUL0M5igoSK4F77mhKcrP_gzKK7APu9JncZlEcwg&oe=6B297453",
+      "media_images": [
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/904314050_18087247034513084_3748182860217390486_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTI2MjE2MzY2Mzc3MDQ5Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTkyMy5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=j8kgaWGDOGAQ7kNvwG5BO72&_nc_oc=Adoo1wYBoRZES0FIl-8sONEf-tb357Ah7tcJVzONWEQBFnXsco-0v2qkf66ZrzFKuG8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXYS3M9TpaOSMWR0K4mgBHbdnkLtM48bEexNjUbq_9XEw&oe=6B297EC3"
+      ],
+      "video_url": null,
+      "video_poster": null,
+      "_keyword": "스팀"
+    },
+    {
+      "id": "Dgq9_7pgM9r",
+      "username": "@gamedev.matthew",
+      "permalink": "https://www.threads.com/@gamedev.matthew/post/Dgq9_7pgM9r",
+      "text": "gamedev.matthew 1인게임개발 12/08/26 혼자 개발 중인 스팀 PC 레이싱 게임에 55톤 K2 흑표 전차를 넣어봤습니다. 356km/h 직선 질주랑 180도 헤어핀 드리프트 추월 영상인데, 다음엔 어떤 특이한 탈것을 넣어보면 재밌을지 의견 부탁드려요. Translate 3 2 2",
+      "has_image": true,
+      "has_video": true,
+      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/934824471_18139142044664537_7979613137891418934_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GBdKuDfZQhoedHFAADbjDgHfR71ubmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=6EifdBPzGLMQ7kNvwGO7GQF&_nc_oc=AdqFuuHFMiuekf87twQkBybNnLap7I6aOh6yjs_vysXHdJ2fSs7LP3oOxma9rSjfZSI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWEcIN7hAGJaqDrUOzZsp567QfnnJd8KR7bOowNIy06Uw&oe=6B2977A5",
+      "media_images": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/945785733_2328139014780870_4634043433772910714_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzMxOTg4OTM1NzA5ODg1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSCJ9&_nc_ohc=o72oSo0tX9UQ7kNvwHCBbgi&_nc_oc=AdoC6G1kTp_P5lfWHtAlPJ0mbYNKECa1iM17-pQf_AQk62A-PfADmJYn4NRhLIoxy3g&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQWPZkLpNDHcbpX9n1qwZSIQvqZ7xixFW1WSEwRPhyxUxA&oe=6B2995C5"
+      ],
+      "video_url": "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQM1aH3oJHgdklSNnuWeLEARKTWT7qtiR5VZhv6QXXDnFqS4_JTWUvfHRHxg9jPURymwVbpdwiu8fB9zQrL-a_R6aGwwSTlsnfdlh7I.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=bLwWe5U8PrgQ7kNvwGXw67V&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgxNDAxODEzNTU2NjQ1MzcsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=47091ed5ea7a302d&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CMjgzOTU2MjcxRjA0ODQ1ODVCNTYxMEE2QkUxN0I5OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUwN0VEMEFCQTJFQTQyMkFBNDE0NTlBQkZENjZGM0ZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACay0uydw5m5QBUCKAJDMywXQCszMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8AOQq0P6jhDDn4a_H0FzWBe8_KOlgktaf09-l6Jcv0aZBGv5pha58I8rm7ckWqgoPsqFuSsoCy6f5wp5ZBwJqjs8ETjiGzk-2bKhBOvUyKJicBhsxGXISsi6yU&oh=00_AQWNS5V8iDSBtJQI_6R8HcqG-k3CugBFILCgAD0CUGNZ0g&oe=6B259B6E",
       "video_poster": null,
       "_keyword": "스팀"
     },
@@ -399,79 +423,48 @@
       "text": "zzxx_game 1d 1인개발 개임을 출시했어요. 쉽지는 않지만 재미는 있었습니다. 스팀 심사는 끝날줄을 모르네요ㅠ Translate 9 11 1",
       "has_image": true,
       "has_video": true,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/940681917_17926213056265549_3835215657856367687_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GL2qEThN-WK5y68-AEd8iytSbDk1bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=0V5b4InciEEQ7kNvwF-0vWO&_nc_oc=AdpxZE-u6QZ1xhYe1Zl8BU_aH9YjUOnTLf_ot16slNEOQEjrdNLcPVa4gl63-1ifUgU&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWVU-SIQB2S9E2zAuXdtK0xBT14acNybFzwbEnxXgBQPw&oe=6B292D97",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/940681917_17926213056265549_3835215657856367687_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GL2qEThN-WK5y68-AEd8iytSbDk1bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=0V5b4InciEEQ7kNvwHX_vNR&_nc_oc=AdofWpFYvMuS-camk76S8EeSt619JwzBzIP3iQyC0rxUH7_lYDfbpvYlvaX24lLSnRY&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWjEnpo3sGAkRYkcRovLR0Ff82MapiHKrmsrqrkv6Sufg&oe=6B2965D7",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958110974_2072290517490572_6388221219680229797_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA1NDc3ODI0NjM3MzcxMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=uTNFmYwaOAIQ7kNvwGAfT3I&_nc_oc=AdpkU_JZaH-OL4-g4xS1uHJ25VFRDPr5KcH9CJPNdnQRfWV2LYo04Ql1NCSxCDSMzmQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQUNSqvoZyBXW56Fkj6w-bGvRozXrMyEAyzzACvCv0hYBw&oe=6B29246E"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958110974_2072290517490572_6388221219680229797_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzA1NDc3ODI0NjM3MzcxMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuTiJ9&_nc_ohc=uTNFmYwaOAIQ7kNvwHyxmgi&_nc_oc=AdoYLDPU7SO6JlexNwisXypql9FSn8Woiy9WNUK33TUy_RC5jdBZeuse2i-0Tsh4rdg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQWQEVfsq8NPcxV61orzPgy-a250nm55GQlWTZ0hsTBfOg&oe=6B2994EE"
       ],
-      "video_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMWQnHGcJtO1oitf_Agy6XycLpMnSVHPN2eoaAqgv4JzB0VRFyNe5jAkSWQ2v4TEkD6pV9C6l299xbIjsfji_0qbG_4udfSHeWKtBY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=utsDk9tglKEQ7kNvwFDB0F5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzkyOTU4NzgwNDI2NTU0OSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f6f1ba826f04423b&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9FMzU1MTkyM0IxODU0NkVDQTk5REU0MDdDRTBBOTJBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmmvHWgK-32T8VAigCQzMsF0AcAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2tEw4-CJbbldRuka7xFDB8PppetBgKCVmtDSEJrlhCAMDinUBH-VnPwkO50DJQv4vAnDI6Hlv4wylV872oscZRm5bxrL_0xqFvbXXMaNlvRgY5RGIg3P2t7z9w&oh=00_AQVy2yAX5EJ9braa_eBO7XXxR88s1VVeHeFlZnqdMMYPOQ&oe=6B251129",
+      "video_url": "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMWQnHGcJtO1oitf_Agy6XycLpMnSVHPN2eoaAqgv4JzB0VRFyNe5jAkSWQ2v4TEkD6pV9C6l299xbIjsfji_0qbG_4udfSHeWKtBY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=utsDk9tglKEQ7kNvwFOjDjn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzkyOTU4NzgwNDI2NTU0OSwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjo3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f6f1ba826f04423b&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9FMzU1MTkyM0IxODU0NkVDQTk5REU0MDdDRTBBOTJBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmmvHWgK-32T8VAigCQzMsF0AcAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyIy-Wre-X7JK91aOsi5me5sfXblRjAr_Dl5KfTRl-TKVdqc1T6T2MPyANGy9F8hiqSfaY0E20AgzXHdJ4WsGBP5s9Cbv2oj6tskPC2oKAtXtdmaofVVoxkTO2o&oh=00_AQU0aYneu5GIIYbaC2eVEzE5jxGTwotlMsw7GXiIo_6yow&oe=6B2581A9",
       "video_poster": null,
       "_keyword": "스팀"
     },
     {
-      "id": "DghT2fDEvhW",
-      "username": "@jwoo_dev",
-      "permalink": "https://www.threads.com/@jwoo_dev/post/DghT2fDEvhW",
-      "text": "jwoo_dev Game Dev 12/04/26 게임개발 155일차 스팀 데모 심사가 통과되었고, 본편 승인심사를 기다리고있다. (+게임등급분류도 함께) 내 로망실현이 가까워지고있다 Translate 74 22 7 1",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/857289223_17922788823441411_8933531407570182318_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GAcyGTMDoDR1rqw-AK4gBLp7R-p7bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDI0LkMzIn0%3D&_nc_ohc=nLAQbeZaibIQ7kNvwH4Ra6V&_nc_oc=Adr9KygDbMe4FTxt7DQ7naRkn4Li87ADF-hZ9vOdAWLztPtrorIMH9qaiL5QVSoYe4Q&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV6Y_Sk1q3ciVHmjoFj0BFeaW169XtlotK-vxGJtVqIFg&oe=6B290F2D",
-      "media_images": [
-        "https://scontent.xx.fbcdn.net/v/t1.6435-9/721462730_18471935464110853_7461352415712720919_n.png?_nc_cat=102&ccb=1-7&_nc_sid=b55947&_nc_ohc=sAvACYNl1tkQ7kNvwFMBjCC&_nc_oc=Adpg1KQe9jL1iv842gPTjZ6y36LTzFkaSLyvghyEB0rzFUEMGZANw0CQLY0kqqB7prY&_nc_zt=23&_nc_ht=scontent.xx&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&oh=00_AQWtUXrKrX5hc1_dvL_3YcePh0NNduE1tgse1uUhv6Fynw&oe=6B4AB551",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/942182247_17929128126441411_7044778867470836299_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDYwMTI0NzQyODQ0MjE5OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTkyMC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=8iD95YJHIm0Q7kNvwGTtbZ8&_nc_oc=AdoY5tI2vyJH0u7QO2_y6gUCIlsgukqg6OibPsPreGM9QRPcipzanLkJmsMpCMsDvM4&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV9Uhj_SgX01oyI_1M8Emwe-aUWT3uPINod1rgyhCo1JA&oe=6B292969"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "스팀"
-    },
-    {
-      "id": "DWU82YYE_4P",
-      "username": "@shiry_82",
-      "permalink": "https://www.threads.com/@shiry_82/post/DWU82YYE_4P",
-      "text": "shiry_82 게임 03/25/26 와 이건 사야한다. 뱀서 정가보다 싼 가격에 디비휴를?! 오늘 만우절인가? Translate 131 35 8 57",
-      "has_image": true,
-      "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/534170282_17905519152233531_8166405230973623300_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GKrK1h87fJaM_Zw-AAQcE0RK5lRxbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40NDguQzMifQ%3D%3D&_nc_ohc=pFXK6FNMdfsQ7kNvwEa5EN0&_nc_oc=Adrv8C9JwEDEPznXc_xxySnDpxggE2ZyhMFR4poVmj9_5Fh1_uQ_lSbyB1C2G39pt40&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbM5BAM004AmbAeTpAkwyrLLrT84t0I6x9n_u5o8gzoQ&oe=6B2932C5",
-      "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/656371047_17931705897233531_6589749358203344905_n.webp?_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=Mzg2MDk3ODQwMDM3OTUzNDg2Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=VBDORBX23CMQ7kNvwFXVmF6&_nc_oc=AdpxRqy-Qhb-W044VdvUUUzD9mr83aGYqcpdyWAlqgoin4gTcXok65cOMG_dhA00vzI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQV-vV6AnWv1-yPulNlqFUGa-Uusn263_SnGVXcIDza9nQ&oe=6B292C82"
-      ],
-      "video_url": null,
-      "video_poster": null,
-      "_keyword": "스팀"
-    },
-    {
-      "id": "DZ66rFpgdV0",
+      "id": "Ddxs1LnkgCS",
       "username": "@optimaarchgames",
-      "permalink": "https://www.threads.com/@optimaarchgames/post/DZ66rFpgdV0",
-      "text": "optimaarchgames 게임 06/23/26 비개발자가 AI 붙잡고 8개월 동안 전업으로 만든 첫 게임입니다. 밥 먹는 시간과 수면 시간을 제외하고 눈 떠 있을때는 거의 게임 개발에만 매달렸습니다.. 처음 만드는 게임이다 보니 걱정도 많았고 게임을 정말 '재밌게' 만들어보자는 생각만으로 여기까지 달려왔습니다. 1인 개발이 역시 쉽지 않다는게 몸소 느껴졌습니다. 중간중간에 슬럼프도 많았고. 제 게임에 대한 의심. \"이 게임이 될까?\" 라는 의문도 스스로 수 없이 했습니다. 하지만 드디어 이번달에 데모 공개를 앞두고 있습니다. 데모에 앞서 플레이 테스터를 모아서 피드백을 받아 더욱 좋은 게임. 재밌는 게임이 되기 위한 노력을 멈추지 않으려고 합니다. 밑에 간략한 게임 설명도 첨부해놨습니다. 플레이 테스트 희망하시는분은 채팅 주시면 감사하겠습니다. 게임 이름: Slotbound 플랫폼: PC 스팀 Translate 497 124 29 42",
+      "permalink": "https://www.threads.com/@optimaarchgames/post/Ddxs1LnkgCS",
+      "text": "optimaarchgames 게임 09/26/26 아무런 경험 없이 무작정 전업으로 게임개발에 뛰어들었던게 엊그제 같은데 벌써 개발한지 벌써 11개월 정도가 지났네요. 스팀 전체 데모 동접순 2위를 기록하고 오늘은 위시리스트를 10만을 달성했습니다.. 게임을 만들면서는 사람들이 조금이라도 플레이해주면 좋겠다는 생각으로 개발했었는데 이제는 기다리고 계신 분들이 많아졌다는게 기쁘면서도 책임감이 좀 생기는 것 같습니다 ㅎㅎ 많이 부족한 게임 관심 가져 주셔서 진심으로 감사합니다 Slotbound는 10월 넥스트 페스트전에 대규모 업데이트를 할 예정입니다. 기다려주시는 만큼 재밌는 게임으로 출시할 수 있도록 열심히 해보겠습니다. Translate 350 57 16 25",
       "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwFV_VyE&_nc_oc=AdqdHhTWEvZSuoAfKy4yWYW2J9Bsh335gf3Zkm11T4ukHY2bt1tCZzKgBRGqrkgyxe0&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXR99uRLF7w7V0hE7L6qqf1QNwWEWUAwsX-C3ebALlL-w&oe=6B2903D3",
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/643633360_18046356356513084_7554857353406542447_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNAQXSY8vR7EEB1AAG9yi068PthobmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=u_EjoQdlD4kQ7kNvwHi90dq&_nc_oc=Ado_2MRwEWRYWt46xsgcRZSJrwK7uAVagTUVxYHiEmGH9QKoHZISvTOQqgFrqY0UpB8&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXY-1lUL0M5igoSK4F77mhKcrP_gzKK7APu9JncZlEcwg&oe=6B297453",
       "media_images": [
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/730373539_18066275651513084_2212653077196086542_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MzkyNTcwODA2NDQ1OTcwOTg0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjU2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=aZshwu2oRJwQ7kNvwE15DPI&_nc_oc=AdpdCDOgkVuNss0iVDr2PoW9-VUUwFgfKBg5BylCaYaFx0cGCWedxT-gLHRB4h96Nus&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUmXlDonTMAe1jyLFbLfJ7UR-lG6M2pA02tepg_rds8Qw&oe=6B29042C",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/729684312_18066275663513084_4280142520531526162_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=MzkyNTcwODA2NDI4MzUyNDA0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjU2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=SZOudlakbs0Q7kNvwGzCiHY&_nc_oc=AdrxtmwLxa9mljb3ZRcG9fCQeq07TmerIr-0K_3BvRsxY8U2G5GoHfCxLaTzDkav-iA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXebs33Fa3wNJMdqtp36M8e6Zh1tPSy3Wi8Rq2jI6My1A&oe=6B2928D2",
-        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/730083602_18066275675513084_7943168295574034102_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=MzkyNTcwODA2NDE0MDk0OTc5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjU2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=KBMRXn4YUEMQ7kNvwG5Z8gn&_nc_oc=Adq2JSmXYhBS9rBawp4CW8y1iXtdTz9Vw-kM0HBcjX_2ryL8ujjVqn3fZ1E_jAcFMVQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXIxf3B8jOdLDBrBptX4IeUOWlK_0tkuKnTABs7fl3qPA&oe=6B291520",
-        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/729729215_18066275684513084_8607500725615527633_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzkyNTcwODA2Mzk2NDc1OTMyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjU2MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=xRLgvfCrqJ4Q7kNvwHJsSN-&_nc_oc=AdrQpKcojUUyAmDL1G1JpduKJLA1xn0RNO4WwL5NTgpZNnZ8nhL-5JYa7-yOAI3WPT0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUVp4Pl-Fv9FfPqBMvZ2OhfikrCBZm0qhp_YrS4heXUAg&oe=6B2904DE"
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/825325599_18080276663513084_4062433361095803656_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5NTE3MTUxMzEwODEzNjA4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTkyMC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=vvV6D-Q-0LQQ7kNvwFxWQl-&_nc_oc=Adoi7m4fWQ9k3ceOWWdwfv2P2R1AHJmkUqdLpYBmmn8zgo7zEN4FXlghP1Ivt9SVPmc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUNeB6KMiKud71aldbLnd-EAE8PuEeKOj_ozGizeq6k-Q&oe=6B296FFF"
       ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "스팀"
     },
     {
-      "id": "Dg8oDV1E8ze",
-      "username": "@forall_littlehaewons",
-      "permalink": "https://www.threads.com/@forall_littlehaewons/post/Dg8oDV1E8ze",
-      "text": "forall_littlehaewons 스팀쫀쫀한카페추천 2d 말 그대롭니다. 스팀 쫀쫀하게 잘 만드시는 라떼장인이 계신 카페 추천 받습미다악! 라떼 마실 때 꾸덕~하니 넘어가는 그 느낌 내는 카페아시면 추천 좀 해주세요 제발🙏 은평, 신촌 근처면 베스트고 마포, 서대문, 강서 및 종로 종구까지도 좋습니다 아신다면 제바아아아알 알려주세용오오오오☕️ Translate 30 52 4 4",
-      "has_image": false,
+      "id": "Dg6WyVjiKA2",
+      "username": "@kkomjilag_kkomjilag",
+      "permalink": "https://www.threads.com/@kkomjilag_kkomjilag/post/Dg6WyVjiKA2",
+      "text": "kkomjilag_kkomjilag 3d 메릴랜드 스팀 블루크랩에 올드베이 시즈닝 중독적 맛 이곳에선 항상 신선한 크랩을 바로 쪄주기때문에 신선하다 가족 친구 모임 있을때 바로 오더하면 20분후 픽업 따뜻하게 먹을 수있어 좋다 오늘은 XL SIZE $129 Translate 12 1 1",
+      "has_image": true,
       "has_video": false,
-      "thumbnail_url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/928925612_17978521794150709_7145645693833305121_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GKxHXjc1gSDNXt8-ACHcuzfmbipjbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=geqAux0mp5oQ7kNvwEjoR9b&_nc_oc=AdoX4N_V62poC_jQ8FtQFIlsZ2tSAfK_Bl_SYj06x0BSy3ukJCtnqjD1kylTP59-rlI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=VJzqf8GSkTgng6OAOotTzA&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQW1pnN-AcSamRKkyeELpfdZcRzqTkLF8ZwgtE2mh70umg&oe=6B2934E9",
-      "media_images": [],
+      "thumbnail_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/937047285_17957128842304553_6486035596854720802_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GPU02jcp3NTd6cs-ACJ5EMcCBwNabmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=qBzUy0pZcQkQ7kNvwEoOmob&_nc_oc=AdpWQROXq5nN59BACjH9awyPl7ZB1r-82zl6xBgz13Xh03Om7aOZnx5QWgFQqWqcMbc&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVUqTO3dif6HBQvjDsJ_AuV0h9p0GVR0tP2-FWTVBx9MQ&oe=6B299033",
+      "media_images": [
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958103629_17958599541304553_5049650383270620724_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTY0OTExNjU3NzY2MDA4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjAwMC5oZHIucmVndWxhcl9waG90by5DMy5FeiJ9&_nc_ohc=BP1g7Nbsn4UQ7kNvwFI7jqp&_nc_oc=AdoRaMA37Vk_GtMy6pcRPE2L0UC7TGq2wE67hV6n7A6siij5oFJ8cTQH0Trb76j-eMg&_nc_zt=23&se=-1&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQIAAAA&oh=00_AQW3mBhBkDNDWG3bIQJ3H7m8dJ136WqUfq_R3udmfbWJEw&oe=6B296CB4",
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/958104135_17958599532304553_6321101472714907967_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTY0OTExNjUxMDQ3NjEzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=X5Is0L5tiLAQ7kNvwEwe37t&_nc_oc=Adq-cQX-C2uyW_ifBxCXclHGbTmWDzsuzRroHCWVmD0_SypP2Z4yEAQgsZ9sNVwzX5Q&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=QmKuPJOQTOpowM2CQqyk6Q&_nc_ss=7330f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW-qH9DGFV2TwfhR24qJhCsZ8MEtuUW7qB6NnXiHkn5tg&oe=6B297BE5"
+      ],
       "video_url": null,
       "video_poster": null,
       "_keyword": "스팀"
     }
   ],
   "summary": {
-    "total": 30,
+    "total": 31,
     "enriched": 0,
     "failed": 0
   }
