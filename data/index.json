@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:00:59.175Z",
+  "generatedAt": "2026-12-18T14:54:30.923Z",
   "categories": [
     {
       "preset": "전체 추천",
@@ -8,7 +8,7 @@
       "total": 40,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:01:34.015Z"
+      "fetchedAt": "2026-12-18T14:55:08.869Z"
     },
     {
       "preset": "쇼핑·살림·자취",
@@ -17,34 +17,34 @@
       "total": 27,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:02:09.459Z"
+      "fetchedAt": "2026-12-18T14:55:46.780Z"
     },
     {
       "preset": "코인·재테크·투자",
       "slug": "_EC_BD_94_EC_9D_B8_C2_B7_EC_9E_AC_ED_85_8C_ED_81_AC_C2_B7_ED_88_AC_EC_9E_90",
       "path": "data/trending/_EC_BD_94_EC_9D_B8_C2_B7_EC_9E_AC_ED_85_8C_ED_81_AC_C2_B7_ED_88_AC_EC_9E_90.json",
-      "total": 38,
+      "total": 36,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:02:39.450Z"
+      "fetchedAt": "2026-12-18T14:56:22.256Z"
     },
     {
       "preset": "부동산·청약",
       "slug": "_EB_B6_80_EB_8F_99_EC_82_B0_C2_B7_EC_B2_AD_EC_95_BD",
       "path": "data/trending/_EB_B6_80_EB_8F_99_EC_82_B0_C2_B7_EC_B2_AD_EC_95_BD.json",
-      "total": 39,
+      "total": 40,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:03:13.670Z"
+      "fetchedAt": "2026-12-18T14:56:59.724Z"
     },
     {
       "preset": "뷰티·패션",
       "slug": "_EB_B7_B0_ED_8B_B0_C2_B7_ED_8C_A8_EC_85_98",
       "path": "data/trending/_EB_B7_B0_ED_8B_B0_C2_B7_ED_8C_A8_EC_85_98.json",
-      "total": 40,
+      "total": 39,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:03:48.962Z"
+      "fetchedAt": "2026-12-18T14:57:57.170Z"
     },
     {
       "preset": "먹방·요리·맛집",
@@ -53,7 +53,7 @@
       "total": 31,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:04:46.483Z"
+      "fetchedAt": "2026-12-18T14:58:58.171Z"
     },
     {
       "preset": "운동·헬스·피트니스",
@@ -62,7 +62,7 @@
       "total": 32,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:05:25.014Z"
+      "fetchedAt": "2026-12-18T14:59:40.550Z"
     },
     {
       "preset": "건강·의학",
@@ -71,16 +71,16 @@
       "total": 32,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:06:02.450Z"
+      "fetchedAt": "2026-12-18T15:00:22.713Z"
     },
     {
       "preset": "IT·테크·AI",
       "slug": "IT_C2_B7_ED_85_8C_ED_81_AC_C2_B7AI",
       "path": "data/trending/IT_C2_B7_ED_85_8C_ED_81_AC_C2_B7AI.json",
-      "total": 39,
+      "total": 40,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:06:40.342Z"
+      "fetchedAt": "2026-12-18T15:01:01.039Z"
     },
     {
       "preset": "게임",
@@ -89,25 +89,25 @@
       "total": 31,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:07:16.054Z"
+      "fetchedAt": "2026-12-18T15:01:44.857Z"
     },
     {
       "preset": "교육·자기계발",
       "slug": "_EA_B5_90_EC_9C_A1_C2_B7_EC_9E_90_EA_B8_B0_EA_B3_84_EB_B0_9C",
       "path": "data/trending/_EA_B5_90_EC_9C_A1_C2_B7_EC_9E_90_EA_B8_B0_EA_B3_84_EB_B0_9C.json",
-      "total": 37,
+      "total": 33,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:08:03.045Z"
+      "fetchedAt": "2026-12-18T15:02:24.852Z"
     },
     {
       "preset": "육아·출산",
       "slug": "_EC_9C_A1_EC_95_84_C2_B7_EC_B6_9C_EC_82_B0",
       "path": "data/trending/_EC_9C_A1_EC_95_84_C2_B7_EC_B6_9C_EC_82_B0.json",
-      "total": 40,
+      "total": 39,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:08:37.752Z"
+      "fetchedAt": "2026-12-18T15:03:18.596Z"
     },
     {
       "preset": "반려동물",
@@ -116,7 +116,7 @@
       "total": 40,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:09:16.570Z"
+      "fetchedAt": "2026-12-18T15:04:00.898Z"
     },
     {
       "preset": "자동차",
@@ -125,16 +125,16 @@
       "total": 39,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:09:52.044Z"
+      "fetchedAt": "2026-12-18T15:04:39.667Z"
     },
     {
       "preset": "여행·캠핑·아웃도어",
       "slug": "_EC_97_AC_ED_96_89_C2_B7_EC_BA_A0_ED_95_91_C2_B7_EC_95_84_EC_9B_83_EB_8F_84_EC_96_B4",
       "path": "data/trending/_EC_97_AC_ED_96_89_C2_B7_EC_BA_A0_ED_95_91_C2_B7_EC_95_84_EC_9B_83_EB_8F_84_EC_96_B4.json",
-      "total": 32,
+      "total": 38,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:10:52.577Z"
+      "fetchedAt": "2026-12-18T15:05:23.190Z"
     },
     {
       "preset": "K-POP·드라마·예능",
@@ -143,25 +143,25 @@
       "total": 40,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:11:31.661Z"
+      "fetchedAt": "2026-12-18T15:06:06.416Z"
     },
     {
       "preset": "인테리어·홈데코",
       "slug": "_EC_9D_B8_ED_85_8C_EB_A6_AC_EC_96_B4_C2_B7_ED_99_88_EB_8D_B0_EC_BD_94",
       "path": "data/trending/_EC_9D_B8_ED_85_8C_EB_A6_AC_EC_96_B4_C2_B7_ED_99_88_EB_8D_B0_EC_BD_94.json",
-      "total": 40,
+      "total": 31,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:12:10.280Z"
+      "fetchedAt": "2026-12-18T15:07:07.560Z"
     },
     {
       "preset": "부업·사이드 프로젝트",
       "slug": "_EB_B6_80_EC_97_85_C2_B7_EC_82_AC_EC_9D_B4_EB_93_9C_20_ED_94_84_EB_A1_9C_EC_A0_9D_ED_8A_B8",
       "path": "data/trending/_EB_B6_80_EC_97_85_C2_B7_EC_82_AC_EC_9D_B4_EB_93_9C_20_ED_94_84_EB_A1_9C_EC_A0_9D_ED_8A_B8.json",
-      "total": 40,
+      "total": 39,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:12:42.719Z"
+      "fetchedAt": "2026-12-18T15:07:45.990Z"
     },
     {
       "preset": "글로벌 가젯·해외 트렌드",
@@ -170,7 +170,7 @@
       "total": 24,
       "enriched": 0,
       "failed": 0,
-      "fetchedAt": "2026-12-18T08:13:25.775Z"
+      "fetchedAt": "2026-12-18T15:08:33.100Z"
     }
   ]
 }
